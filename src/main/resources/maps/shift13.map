@@ -1,0 +1,148 @@
+title Shift 13: MARIGOLD: WHEELHOUSE
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    ..k=o..
+#    ....|..
+#    S-h-o?x
+#    ..|....
+#    ..cbB..
+sky skynight
+
+
+# --- k01: brass key
+rect k01 544 -256 1248 256 f=-64 c=128 ft=floorwood ct=beams wt=hull lt=hull light=0.69 tint=1.05,0.97,0.9
+rect s0 856 -40 936 40 in=k01 f=-40 ft=tread lt=machine light=0.95 pulse
+rect s1 1164 172 1228 236 in=k01 f=0 ft=cratetop lt=crate
+rect s2 1100 172 1164 236 in=k01 f=-32 ft=cratetop lt=crate
+
+# --- o02: outdoors
+rect o02 1440 -320 2144 320 f=-32 c=388 ft=dock ct=sky wt=hull lt=dock light=0.68 tint=1.05,0.97,0.9
+rect s3 1460 -300 1524 -236 in=o02 f=32 ft=cratetop lt=crate
+rect s4 1524 -300 1588 -236 in=o02 f=0 ft=cratetop lt=crate
+rect s5 1460 236 1524 300 in=o02 f=32 ft=cratetop lt=crate
+rect s6 1524 236 1588 300 in=o02 f=0 ft=cratetop lt=crate
+
+# --- S10: start
+poly S10 -160,-1120 160,-1120 256,-1024 256,-768 160,-672 -160,-672 -256,-768 -256,-1024 f=0 c=288 ft=grating ct=beams wt=hull lt=hull light=0.54 tint=1.05,0.97,0.9
+
+# --- h11: pillared hall
+poly h11 704,-1184 1088,-1184 1152,-1120 1152,-672 1088,-608 704,-608 640,-672 640,-1120 f=-64 c=192 ft=tread ct=roofing wt=cabin lt=cabin light=0.59 tint=1.05,0.97,0.9
+pillar h11 726 -1082 790 -1018 machine
+pillar h11 726 -774 790 -710 machine
+pillar h11 1002 -1082 1066 -1018 machine
+pillar h11 1002 -774 1066 -710 machine
+rect s7 840 -952 952 -840 in=h11 f=-56 ft=tread lt=machine light=0.81
+
+# --- o12: outdoors
+rect o12 1440 -1216 2144 -576 f=-16 c=404 ft=dock ct=sky wt=hull lt=dock light=0.62 tint=1.05,0.97,0.9
+rect s8 1460 -1196 1524 -1132 in=o12 f=48 ft=cratetop lt=crate
+rect s9 1524 -1196 1588 -1132 in=o12 f=16 ft=cratetop lt=crate
+rect s10 1460 -660 1524 -596 in=o12 f=48 ft=cratetop lt=crate
+rect s11 1524 -660 1588 -596 in=o12 f=16 ft=cratetop lt=crate
+rect s12 1682 -796 1812 -726 in=o12 f=44 ft=tread lt=corrred
+
+# --- x13: secret
+rect x13 2560 -1024 2816 -768 f=-16 c=208 ft=grating ct=roofing wt=cabin lt=cabin light=0.53 tint=1.05,0.97,0.9 secret
+
+# --- c21: crate store
+poly c21 672,-2016 1120,-2016 1216,-1920 1216,-1664 1120,-1568 672,-1568 576,-1664 576,-1920 f=-16 c=208 ft=floorwood ct=beams wt=hull lt=hull light=0.68 tint=1.05,0.97,0.9
+
+# --- B22: boss arena
+poly B22 1548,-2492 2396,-2492 2492,-2396 2492,-1568 2396,-1472 1548,-1472 1452,-1568 1452,-2396 f=0 c=420 ft=dock ct=sky wt=hull lt=dock light=0.72 tint=1.05,0.97,0.9
+pillar B22 1676 -2273 1748 -2201 machine
+pillar B22 1676 -1763 1748 -1691 machine
+pillar B22 2196 -2273 2268 -2201 machine
+pillar B22 2196 -1763 2268 -1691 machine
+rect s13 2362 -2402 2442 -2322 in=B22 f=12 ft=hazard lt=hazard exit light=0.95 pulse
+rect dk01o02 1248 -64 1264 64 f=-64 door=dsteel open=48  ft=grating wt=dsteel light=0.56 tint=1.05,0.97,0.9
+stairs ck01o02 1264 -64 1440 64 e 2 -64 -32 cs=1264,0,72,1440,0,104 ft=grating ct=roofing wt=hull light=0.56 tint=1.05,0.97,0.9
+stairs co02o12 1728 -576 1856 -320 s 1 -32 -16 cs=1792,-320,104,1792,-576,120 ft=grating ct=roofing wt=hull light=0.47 tint=1.05,0.97,0.9
+stairs cS10h11 256 -960 640 -832 e 4 0 -64 cs=256,-896,136,640,-896,72 ft=grating ct=roofing wt=hull light=0.51 tint=1.05,0.97,0.9
+stairs ch11o12 1152 -960 1440 -832 e 3 -64 -16 cs=1152,-896,72,1440,-896,120 ft=grating ct=roofing wt=hull light=0.51 tint=1.05,0.97,0.9
+rect do12x13 2144 -928 2160 -864 f=-16 door=hull open=96 quiet ft=grating wt=hull light=0.48 tint=1.05,0.97,0.9
+rect co12x13 2160 -928 2560 -864 f=-16 c=120 ft=grating ct=roofing wt=hull light=0.48 tint=1.05,0.97,0.9
+stairs ch11c21 832 -1568 960 -1184 s 3 -64 -16 cs=896,-1184,72,896,-1568,120 ft=grating ct=roofing wt=hull light=0.49 tint=1.05,0.97,0.9
+rect dc21B22 1216 -1856 1232 -1728 f=-16 door=dbrass open=96 stay key=brass ft=grating wt=dsteel light=0.57 tint=1.05,0.97,0.9
+stairs cc21B22 1232 -1856 1452 -1728 e 1 -16 0 cs=1232,-1792,120,1452,-1792,136 ft=grating ct=roofing wt=hull light=0.57 tint=1.05,0.97,0.9
+
+thing brass 896 0
+thing charges 1196 204
+decal 670 -256 12 stide 84 34 on=k01
+thing urchin 780 -191 a=45
+thing drudge 701 173 a=0
+thing urchin 1095 55 a=225
+thing snapper 1201 -174 a=45
+thing stoker 912 -119 a=0 g=ambk01
+take brass spawn:ambk01;msg:BRASS_KEY._AND_COMPANY.
+thing harpoons 762 207
+thing harpoons 726 -92
+thing cells 929 -83
+thing sardines 1125 -130
+thing sardines 586 212
+thing rivets 1492 -268
+thing charges 1492 268
+thing lamp 1662 280
+thing lamp 1922 280
+thing stoker 1572 -168 a=135
+thing urchin 1611 -4 a=180
+thing drudge 2021 68 a=180
+thing cells 1707 82
+thing harpoons 1989 72
+thing thermos 1714 127
+thing sardines 2113 273
+thing vest 1875 -98
+start 0 -896 0
+thing charges 147 -964
+thing charges -14 -812
+decal 750 -1184 12 sshift 84 34 on=h11
+decal 1042 -1184 12 sshift 84 34 on=h11
+thing stoker 818 -955 a=315
+thing urchin 1108 -757 a=180
+thing drudge 870 -738 a=90
+thing charges 1066 -1147
+thing shells 1120 -1084
+thing sardines 679 -688
+thing thermos 725 -678
+thing barrel 963 -787
+thing charges 1492 -1164
+thing shells 1492 -628
+thing lamp 1662 -616
+thing lamp 1922 -616
+thing urchin 1755 -825 a=0
+thing urchin 1751 -996 a=45
+thing drudge 1894 -1133 a=45
+thing snapper 2079 -1045 a=45
+thing rivets 1997 -826
+thing rivets 1928 -1119
+thing medkit 1895 -1067
+thing sardines 1857 -746
+thing barrel 1939 -810
+thing charges 2628 -956
+thing cells 2748 -956
+thing medkit 2628 -836
+thing vest 2748 -836
+thing urchin 1049 -1835 a=90
+thing urchin 690 -1935 a=315
+thing stoker 987 -1796 a=180
+thing rivets 1132 -1664
+thing shells 761 -1977
+thing thermos 812 -1846
+thing sardines 915 -1874
+thing lampwick 2012 -2022 a=135 g=boss
+enter B22 spawn:boss;music:boss;msg:SOMETHING_ENORMOUS_HAS_BEEN_KEEPING_THE_LIGHT_ON.
+thing rivets 1691 -2420
+thing shells 1639 -2012
+thing shells 1782 -1926
+thing cells 1797 -2137
+thing cells 1772 -2305
+thing harpoons 2375 -2253
+thing harpoons 2302 -1702
+thing charges 2147 -1600
+thing medkit 2045 -1733
+thing medkit 2084 -1682
+thing thermos 1791 -2390
+thing vest 1676 -2342
+thing barrel 2394 -1720
+thing barrel 1804 -1632
+thing barrel 1781 -2056
+thing barrel 1807 -1525
+checkpoint dc21B22

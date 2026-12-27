@@ -1,0 +1,179 @@
+title Shift 4: THE ROPEWALK
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    k=h-S-o
+#    ..|...|
+#    x?c...l
+#    ..|...|
+#    ..mGr.p
+#    ....|..
+#    ....E..
+sky skystorm
+
+
+# --- k00: brass key
+rect k00 -256 -288 256 288 f=32 c=288 ft=tread ct=roofing wt=corrred lt=corrred light=0.63 tint=1,1.02,0.98
+rect s0 -40 -40 40 40 in=k00 f=56 ft=tread lt=machine light=0.95 pulse
+rect s1 -236 -268 -172 -204 in=k00 f=96 ft=cratetop lt=crate
+rect s2 -172 -268 -108 -204 in=k00 f=64 ft=cratetop lt=crate
+
+# --- h01: pillared hall
+rect h01 608 -224 1184 224 f=-16 c=240 ft=concrete ct=beams wt=hallwall lt=hallwall light=0.67 tint=1,1.02,0.98
+pillar h01 718 -146 766 -98 machine
+pillar h01 718 98 766 146 machine
+pillar h01 1026 -146 1074 -98 machine
+pillar h01 1026 98 1074 146 machine
+rect s3 840 -56 952 56 in=h01 f=-8 ft=tread lt=machine light=0.81
+
+# --- S02: start
+poly S02 1632,-320 1952,-320 2048,-224 2048,224 1952,320 1632,320 1536,224 1536,-224 f=0 c=256 ft=concrete ct=beams wt=corrred lt=corrred light=0.56 tint=1,1.02,0.98
+
+# --- o03: outdoors
+rect o03 2336 -320 3040 320 f=0 c=420 ft=concrete ct=sky wt=corr lt=concrete light=0.63 tint=1,1.02,0.98
+rect s4 2956 -300 3020 -236 in=o03 f=64 ft=cratetop lt=crate
+rect s5 2892 -300 2956 -236 in=o03 f=32 ft=cratetop lt=crate
+rect s6 2956 236 3020 300 in=o03 f=64 ft=cratetop lt=crate
+rect s7 2892 236 2956 300 in=o03 f=32 ft=cratetop lt=crate
+rect s8 2578 100 2708 170 in=o03 f=60 ft=tread lt=truck
+
+# --- x10: secret
+rect x10 -128 -1024 128 -768 f=32 c=256 ft=concrete ct=beams wt=hallwall lt=hallwall light=0.66 tint=1,1.02,0.98 secret
+
+# --- c11: crate store
+poly c11 736,-1120 1056,-1120 1152,-1024 1152,-768 1056,-672 736,-672 640,-768 640,-1024 f=32 c=224 ft=tread ct=beams wt=corrred lt=corrred light=0.65 tint=1,1.02,0.98
+
+# --- l13: gate lever
+poly l13 2496,-1120 2880,-1120 2944,-1056 2944,-736 2880,-672 2496,-672 2432,-736 2432,-1056 f=-48 c=240 ft=tread ct=roofing wt=corr lt=corr light=0.67 tint=1,1.02,0.98
+
+# --- m21: machinery
+poly m21 640,-2048 1152,-2048 1248,-1952 1248,-1632 1152,-1536 640,-1536 544,-1632 544,-1952 f=80 c=304 ft=concrete ct=beams wt=corrred lt=corrred light=0.56 tint=1,1.02,0.98
+rect s9 654 -1972 1138 -1916 in=m21 f=104 ft=belt lt=machine scroll=-70,0
+rect s10 654 -1668 1138 -1612 in=m21 f=104 ft=belt lt=machine scroll=70,0
+rect s11 852 -1836 940 -1748 in=m21 f=88 crush=94,230 ft=hazard lt=hazard
+
+# --- r22: raised dais
+rect r22 1440 -2112 2144 -1472 f=80 c=368 ft=tread ct=roofing wt=corrred lt=corrred light=0.58 tint=1,1.02,0.98
+rect s12 1688 -1864 1896 -1720 in=r22 f=144 ft=tread lt=machine
+rect s13 1624 -1832 1688 -1752 in=r22 fs=1624,-1792,80,1688,-1792,144 ft=tread lt=machine
+rect s14 1896 -1832 1960 -1752 in=r22 fs=1960,-1792,80,1896,-1792,144 ft=tread lt=machine
+rect s15 1460 -2092 1524 -2028 in=r22 f=144 ft=cratetop lt=crate
+rect s16 1524 -2092 1588 -2028 in=r22 f=112 ft=cratetop lt=crate
+
+# --- p23: pool
+poly p23 2400,-2080 2976,-2080 3040,-2016 3040,-1568 2976,-1504 2400,-1504 2336,-1568 2336,-2016 f=0 c=288 ft=tread ct=roofing wt=corr lt=corr light=0.67 tint=1,1.02,0.98
+rect s17 2452 -1968 2924 -1616 in=p23 f=-20 ft=vat lt=hallwall wade pulse light=0.74 dmg=9
+rect s18 2640 -1832 2736 -1752 in=s17 f=4 ft=tread lt=machine
+
+# --- E32: way out
+poly E32 1632,-2912 1952,-2912 2016,-2848 2016,-2528 1952,-2464 1632,-2464 1568,-2528 1568,-2848 f=96 c=320 ft=tread ct=beams wt=corr lt=corr light=0.69 tint=1,1.02,0.98
+rect s19 1752 -2728 1832 -2648 in=E32 f=108 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E32 1656 -2824 1688 -2792 machine
+pillar E32 1656 -2584 1688 -2552 machine
+pillar E32 1896 -2824 1928 -2792 machine
+pillar E32 1896 -2584 1928 -2552 machine
+rect dk00h01 256 -64 272 64 f=32 door=dsteel open=144  ft=tread wt=dsteel light=0.56 tint=1,1.02,0.98
+stairs ck00h01 272 -64 608 64 e 3 32 -16 cs=272,0,168,608,0,120 ft=tread ct=roofing wt=hallwall light=0.56 tint=1,1.02,0.98
+stairs ch01S02 1184 -64 1536 64 e 1 -16 0 cs=1184,0,120,1536,0,136 ft=tread ct=roofing wt=hallwall light=0.56 tint=1,1.02,0.98
+rect cS02o03 2048 -64 2336 64 f=0 c=136 ft=tread ct=roofing wt=hallwall light=0.50 tint=1,1.02,0.98
+stairs ch01c11 832 -672 960 -224 s 3 -16 32 cs=896,-224,120,896,-672,168 ft=tread ct=roofing wt=hallwall light=0.48 tint=1,1.02,0.98
+stairs co03l13 2624 -672 2752 -320 s 3 0 -48 cs=2688,-320,136,2688,-672,88 ft=tread ct=roofing wt=hallwall light=0.53 tint=1,1.02,0.98
+rect dx10c11 624 -928 640 -864 f=32 door=corrred open=144 quiet ft=tread wt=corrred light=0.49 tint=1,1.02,0.98
+rect cx10c11 128 -928 624 -864 f=32 c=168 ft=tread ct=roofing wt=corrred light=0.49 tint=1,1.02,0.98
+stairs cc11m21 832 -1536 960 -1120 s 3 32 80 cs=896,-1120,168,896,-1536,216 ft=tread ct=roofing wt=hallwall light=0.50 tint=1,1.02,0.98
+stairs cl13p23 2624 -1504 2752 -1120 s 3 -48 0 cs=2688,-1120,88,2688,-1504,136 ft=tread ct=roofing wt=hallwall light=0.51 tint=1,1.02,0.98
+rect cm21r22 1248 -1856 1440 -1728 f=80 c=216 ft=tread ct=roofing wt=hallwall light=0.55 tint=1,1.02,0.98
+stairs cr22E32 1728 -2464 1856 -2112 s 1 80 96 cs=1792,-2112,216,1792,-2464,232 ft=tread ct=roofing wt=hallwall light=0.48 tint=1,1.02,0.98
+
+thing brass 0 0
+thing rivets -204 -236
+decal -178 288 108 swork 84 34 on=k00
+decal 178 288 108 swork 84 34 on=k00
+thing bellows -12 111 a=135
+thing snapper -67 116 a=270 g=ambk00
+thing drudge 70 -96 a=180 g=ambk00
+take brass spawn:ambk00;msg:BRASS_KEY._AND_COMPANY.
+thing charges -215 120
+thing rivets -62 -141
+thing shells 112 -52
+thing sardines -103 99
+thing sardines -123 38
+decal 702 224 48 pipe 28 128 on=h01
+thing stoker 667 -139 a=0
+thing drudge 886 -79 a=315
+thing cells 748 20
+thing shells 822 86
+thing thermos 677 143
+thing medkit 1058 -194
+start 1792 0 0
+thing rivets 1584 -106
+thing cells 1918 -284
+thing rivets 2988 -268
+thing rivets 2988 268
+thing lamp 2558 280
+thing lamp 2818 280
+thing drudge 2510 -38 a=45
+thing drudge 2896 -64 a=180
+thing snapper 2680 18 a=0
+thing cells 2545 -290
+thing shells 2920 119
+thing medkit 2573 -174
+thing medkit 2862 208
+thing cells -60 -956
+thing medkit 60 -956
+thing vest -60 -836
+thing harpoons 60 -836
+thing stoker 1049 -1076 a=135
+thing drudge 985 -812 a=90
+thing harpoons 762 -775
+thing rivets 767 -871
+thing thermos 672 -775
+thing thermos 1037 -1034
+switch 2944 -896 0 swoff 32 32 on=l13 texon=swon action=gate:g1
+thing drudge 2698 -946 a=180
+thing snapper 2814 -743 a=135
+thing snapper 2739 -835 a=90
+thing cells 2888 -1023
+thing cells 2514 -739
+thing sardines 2626 -940
+thing sardines 2875 -1064
+thing stoker 1117 -1857 a=0
+thing snapper 1026 -1880 a=45
+thing stoker 816 -1779 a=270 g=enterm21
+enter m21 spawn:enterm21
+thing rivets 723 -1802
+thing harpoons 677 -1790
+thing charges 776 -1591
+thing sardines 734 -1862
+thing thermos 614 -1690
+thing barrel 944 -1708
+thing vest 1057 -1594
+mask r22 s12 rail
+thing medkit 1792 -1792
+thing charges 1492 -2060
+decal 2018 -2112 144 pipe 28 128 on=r22
+decal 1792 -2112 232 sexit 64 20 on=r22
+thing stoker 1609 -1973 a=0
+thing drudge 1954 -1588 a=225
+thing snapper 1485 -1917 a=90 g=enterr22
+thing drudge 2043 -1905 a=90 g=enterr22
+enter r22 spawn:enterr22
+thing shells 1497 -1673
+thing harpoons 1861 -1893
+thing shells 2054 -1529
+thing medkit 1590 -1931
+thing medkit 1729 -1590
+thing barrel 1788 -1684
+thing vest 2688 -1792
+decal 2494 -2080 64 pipe 28 128 on=p23
+thing snapper 2402 -1902 a=0
+thing snapper 2821 -1538 a=225
+thing stoker 2889 -2030 a=180
+thing rivets 2372 -1626
+thing shells 2381 -1951
+thing thermos 2460 -2008
+thing sardines 2938 -1536
+thing vest 2987 -1595
+thing stoker 1878 -2681 a=45
+thing rivets 1791 -2612
+thing sardines 1707 -2723
+thing sardines 1729 -2766
+mask cm21r22 r22 gate blocks gate=g1

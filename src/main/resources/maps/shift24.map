@@ -1,0 +1,188 @@
+title Shift 24: MOTHER FATHOM
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    S-w=p
+#    ..|..
+#    k-h-w
+#    ..b..
+#    ..r=B
+sky skydeep
+
+
+# --- S00: start
+rect S00 -256 -320 256 320 f=0 c=224 ft=abyssfloor ct=abyssfloor wt=coral lt=coral light=0.73 tint=1.02,0.95,1.1
+rect s0 172 -300 236 -236 in=S00 f=64 ft=abyssfloor lt=coral
+rect s1 108 -300 172 -236 in=S00 f=32 ft=abyssfloor lt=coral
+
+# --- w01: weapon
+poly w01 736,-288 1056,-288 1152,-192 1152,192 1056,288 736,288 640,192 640,-192 f=-64 c=160 ft=abyssfloor ct=flesh wt=flesh lt=flesh light=0.64 tint=1.02,0.95,1.1
+rect s2 856 -40 936 40 in=w01 f=-40 ft=abyssfloor lt=coral light=0.95 pulse
+
+# --- p02: pool
+rect p02 1504 -256 2080 256 f=-80 c=208 ft=abyssfloor ct=abyssfloor wt=flesh lt=flesh light=0.68 tint=1.02,0.95,1.1
+rect s3 1620 -144 1964 144 in=p02 f=-100 ft=vat lt=flesh wade pulse light=0.79 dmg=9
+rect s4 1744 -40 1840 40 in=s3 f=-76 ft=abyssfloor lt=coral
+
+# --- k10: brass key
+rect k10 -288 -1120 288 -672 f=-96 c=160 ft=abyssfloor ct=abyssfloor wt=flesh lt=flesh light=0.75 tint=1.02,0.95,1.1
+rect s5 -40 -936 40 -856 in=k10 f=-72 ft=abyssfloor lt=coral light=0.95 pulse
+rect s6 204 -756 268 -692 in=k10 f=-32 ft=abyssfloor lt=coral
+rect s7 140 -756 204 -692 in=k10 f=-64 ft=abyssfloor lt=coral
+
+# --- h11: pillared hall
+poly h11 672,-1152 1120,-1152 1184,-1088 1184,-704 1120,-640 672,-640 608,-704 608,-1088 f=-144 c=144 ft=abyssfloor ct=flesh wt=coral lt=coral light=0.61 tint=1.02,0.95,1.1
+pillar h11 718 -1058 766 -1010 coral
+pillar h11 718 -782 766 -734 coral
+pillar h11 1026 -1058 1074 -1010 coral
+pillar h11 1026 -782 1074 -734 coral
+rect s8 840 -952 952 -840 in=h11 f=-136 ft=abyssfloor lt=coral light=0.86
+
+# --- w12: weapon
+rect w12 1504 -1120 2080 -672 f=-192 c=64 ft=abyssfloor ct=flesh wt=flesh lt=flesh light=0.65 tint=1.02,0.95,1.1
+rect s9 1752 -936 1832 -856 in=w12 f=-168 ft=abyssfloor lt=coral light=0.95 pulse
+rect s10 1524 -756 1588 -692 in=w12 f=-128 ft=abyssfloor lt=coral
+rect s11 1588 -756 1652 -692 in=w12 f=-160 ft=abyssfloor lt=coral
+
+# --- r21: raised dais
+rect r21 576 -2112 1216 -1472 f=-192 c=64 ft=abyssfloor ct=abyssfloor wt=flesh lt=flesh light=0.59 tint=1.02,0.95,1.1
+rect s12 792 -1864 1000 -1720 in=r21 f=-128 ft=abyssfloor lt=coral
+rect s13 728 -1832 792 -1752 in=r21 fs=728,-1792,-192,792,-1792,-128 ft=abyssfloor lt=coral
+rect s14 1000 -1832 1064 -1752 in=r21 fs=1064,-1792,-192,1000,-1792,-128 ft=abyssfloor lt=coral
+rect s15 1132 -2092 1196 -2028 in=r21 f=-128 ft=abyssfloor lt=coral
+rect s16 1068 -2092 1132 -2028 in=r21 f=-160 ft=abyssfloor lt=coral
+
+# --- B22: boss arena
+poly B22 1664,-2872 2720,-2872 2912,-2680 2912,-1664 2720,-1472 1664,-1472 1472,-1664 1472,-2680 f=-208 c=304 ft=abyssfloor ct=sky wt=flesh lt=abyssfloor light=0.62 tint=1.02,0.95,1.1
+pillar B22 1796 -2558 1868 -2486 coral
+pillar B22 1796 -1858 1868 -1786 coral
+pillar B22 2516 -2558 2588 -2486 coral
+pillar B22 2516 -1858 2588 -1786 coral
+pillar B22 1542 -2202 1602 -2142 coral
+pillar B22 2162 -2792 2222 -2732 coral
+pillar B22 2782 -2202 2842 -2142 coral
+pillar B22 2162 -1612 2222 -1552 coral
+rect s17 2742 -2702 2822 -2622 in=B22 f=-196 ft=hazard lt=hazard exit light=0.95 pulse
+stairs cS00w01 256 -64 640 64 e 4 0 -64 cs=256,0,136,640,0,72 ft=abyssfloor ct=flesh wt=flesh light=0.55 tint=1.02,0.95,1.1
+rect dw01p02 1152 -64 1168 64 f=-64 door=dsteel open=48  ft=abyssfloor wt=dsteel light=0.48 tint=1.02,0.95,1.1
+stairs cw01p02 1168 -64 1504 64 e 1 -64 -80 cs=1168,0,72,1504,0,56 ft=abyssfloor ct=flesh wt=flesh light=0.48 tint=1.02,0.95,1.1
+stairs cw01h11 832 -640 960 -288 s 5 -64 -144 cs=896,-288,72,896,-640,-8 ft=abyssfloor ct=flesh wt=flesh light=0.51 tint=1.02,0.95,1.1
+stairs ck10h11 288 -960 608 -832 e 3 -96 -144 cs=288,-896,40,608,-896,-8 ft=abyssfloor ct=flesh wt=flesh light=0.58 tint=1.02,0.95,1.1
+stairs ch11w12 1184 -960 1504 -832 e 3 -144 -192 cs=1184,-896,-8,1504,-896,-56 ft=abyssfloor ct=flesh wt=flesh light=0.55 tint=1.02,0.95,1.1
+rect dh11r21 832 -1168 960 -1152 f=-144 door=dbrass open=-32 stay key=brass ft=abyssfloor wt=dsteel light=0.54 tint=1.02,0.95,1.1
+stairs ch11r21 832 -1472 960 -1168 s 3 -144 -192 cs=896,-1168,-8,896,-1472,-56 ft=abyssfloor ct=flesh wt=flesh light=0.54 tint=1.02,0.95,1.1
+rect dr21B22 1216 -1856 1232 -1728 f=-192 door=dsteel open=-80  ft=abyssfloor wt=dsteel light=0.51 tint=1.02,0.95,1.1
+stairs cr21B22 1232 -1856 1472 -1728 e 1 -192 -208 cs=1232,-1792,-56,1472,-1792,-72 ft=abyssfloor ct=flesh wt=flesh light=0.51 tint=1.02,0.95,1.1
+
+start 0 0 0
+thing rivets 204 -268
+decal -178 -320 76 smissing 40 52 on=S00
+decal 178 -320 76 smissing 40 52 on=S00
+thing cells 39 149
+thing harpoons 56 90
+thing gun3 896 0
+thing urchin 800 117 a=0
+thing urchin 992 -102 a=0
+thing urchin 693 134 a=180
+thing stoker 830 61 a=315
+thing shells 1008 171
+thing charges 918 111
+thing charges 919 -81
+thing medkit 894 -135
+thing thermos 1099 -155
+thing vest 1792 0
+decal 1598 -256 -4 smissing 40 52 on=p02
+decal 1986 256 -4 smissing 40 52 on=p02
+thing lampray 1965 -190 a=270
+thing stoker 1967 190 a=0
+thing drudge 1658 -206 a=90
+thing cells 1956 222
+thing charges 1891 210
+thing cells 2050 186
+thing sardines 1580 214
+thing thermos 2048 -212
+thing brass 0 -896
+thing charges 236 -724
+decal 194 -1120 -20 smissing 40 52 on=k10
+thing urchin -107 -894 a=270
+thing stoker -189 -1035 a=0
+thing lampray 172 -997 a=135
+thing lampray 69 -905 a=270 g=ambk10
+thing drudge -9 -974 a=315 g=ambk10
+take brass spawn:ambk10;msg:BRASS_KEY._AND_COMPANY.
+thing cells -78 -803
+thing harpoons 147 -1086
+thing shells -135 -1027
+thing harpoons -102 -770
+thing thermos 15 -827
+thing thermos -97 -838
+thing vest 247 -1064
+decal 734 -1152 -68 smissing 40 52 on=h11
+decal 1058 -640 -68 smissing 40 52 on=h11
+thing stoker 801 -887 a=315
+thing lampray 988 -954 a=0
+thing drudge 643 -1016 a=180
+thing shells 992 -812
+thing rivets 779 -816
+thing harpoons 1023 -925
+thing sardines 915 -1000
+thing thermos 673 -1048
+thing barrel 795 -1010
+thing gun5 1792 -896
+thing sardines 1556 -724
+decal 1598 -1120 -116 smissing 40 52 on=w12
+thing urchin 1625 -1002 a=135
+thing lampray 1910 -1057 a=90
+thing urchin 1638 -805 a=135
+thing urchin 1934 -970 a=180
+thing shells 1770 -809
+thing shells 1722 -995
+thing sardines 1797 -957
+thing sardines 1768 -1009
+thing barrel 1723 -933
+thing vest 1559 -775
+thing charges 896 -1792
+thing shells 1164 -2060
+decal 1106 -1472 -116 smissing 40 52 on=r21
+thing stoker 833 -1683 a=180
+thing lampray 670 -1563 a=90
+thing urchin 690 -1832 a=0
+thing rivets 653 -1916
+thing shells 1160 -1522
+thing cells 708 -1956
+thing medkit 720 -1677
+thing thermos 653 -1987
+thing vest 941 -1970
+thing fathom 2252 -2212 a=135 g=boss
+enter B22 spawn:boss;music:boss;msg:MOTHER_FATHOM_OPENS_ALL_THREE_EYES.
+thing rivets 2648 -1685
+thing shells 2852 -1662
+thing shells 1757 -2610
+thing cells 1663 -2565
+thing cells 2605 -2067
+thing harpoons 1944 -1849
+thing harpoons 2452 -2524
+thing charges 1962 -2413
+thing medkit 2405 -2573
+thing medkit 1525 -2608
+thing thermos 1955 -2154
+thing vest 2809 -2562
+thing rivets 2115 -1843
+thing shells 1898 -2375
+thing shells 2055 -2582
+thing cells 2353 -1520
+thing cells 2839 -2367
+thing harpoons 1753 -2806
+thing harpoons 2507 -2127
+thing charges 2733 -2746
+thing medkit 1515 -2674
+thing medkit 2596 -1962
+thing thermos 2003 -1760
+thing vest 1749 -2220
+thing barrel 2385 -2652
+thing barrel 1594 -2499
+thing barrel 2785 -1651
+thing barrel 2723 -1553
+thing barrel 1985 -2313
+thing barrel 2313 -2631
+thing barrel 2737 -1933
+checkpoint dh11r21
+checkpoint dr21B22

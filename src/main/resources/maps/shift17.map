@@ -1,0 +1,200 @@
+title Shift 17: PLATFORM DOLLY
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    S-o-o=k
+#    ..|.|..
+#    ..m.c..
+#    ..b....
+#    l-r-mGE
+#    ..?....
+#    ..x....
+sky skystorm
+
+
+# --- S00: start
+poly S00 -224,-256 224,-256 320,-160 320,160 224,256 -224,256 -320,160 -320,-160 f=0 c=420 ft=tread ct=sky wt=rigwall lt=tread light=0.76 tint=1,1,1
+
+# --- o01: outdoors
+rect o01 544 -320 1248 320 f=-64 c=356 ft=tread ct=sky wt=rigwall lt=tread light=0.66 tint=1,1,1
+rect s0 1164 -300 1228 -236 in=o01 f=0 ft=tread lt=corrred
+rect s1 1100 -300 1164 -236 in=o01 f=-32 ft=tread lt=corrred
+
+# --- o02: outdoors
+poly o02 1504,-320 2080,-320 2144,-256 2144,256 2080,320 1504,320 1440,256 1440,-256 f=-32 c=388 ft=tread ct=sky wt=rigwall lt=tread light=0.62 tint=1,1,1
+rect s2 1996 -236 2060 -172 in=o02 f=32 ft=tread lt=corrred
+rect s3 1932 -236 1996 -172 in=o02 f=0 ft=tread lt=corrred
+rect s4 1996 172 2060 236 in=o02 f=32 ft=tread lt=corrred
+rect s5 1932 172 1996 236 in=o02 f=0 ft=tread lt=corrred
+rect s6 1682 100 1812 170 in=o02 f=28 ft=tread lt=corrred
+
+# --- k03: brass key
+poly k03 2496,-288 2880,-288 2976,-192 2976,192 2880,288 2496,288 2400,192 2400,-192 f=-96 c=192 ft=grating ct=roofing wt=corrred lt=corrred light=0.71 tint=1,1,1
+rect s7 2648 -40 2728 40 in=k03 f=-72 ft=grating lt=machine light=0.95 pulse
+
+# --- m11: machinery
+poly m11 608,-1120 1184,-1120 1248,-1056 1248,-736 1184,-672 608,-672 544,-736 544,-1056 f=-16 c=240 ft=grating ct=roofing wt=rigwall lt=rigwall light=0.73 tint=1,1,1
+rect s8 654 -1060 1138 -1004 in=m11 f=8 ft=belt lt=machine scroll=-70,0
+rect s9 654 -788 1138 -732 in=m11 f=8 ft=belt lt=machine scroll=70,0
+rect s10 852 -940 940 -852 in=m11 f=-8 crush=-2,134 ft=hazard lt=hazard
+
+# --- c12: crate store
+poly c12 1536,-1184 2048,-1184 2112,-1120 2112,-672 2048,-608 1536,-608 1472,-672 1472,-1120 f=-96 c=160 ft=grating ct=roofing wt=hallwall lt=hallwall light=0.72 tint=1,1,1
+rect s11 1628 -1060 1692 -996 in=c12 f=-32 ft=tread lt=corrred
+rect s12 1628 -796 1692 -732 in=c12 f=-64 ft=tread lt=corrred
+
+# --- l20: gate lever
+poly l20 -160,-2016 160,-2016 256,-1920 256,-1664 160,-1568 -160,-1568 -256,-1664 -256,-1920 f=-96 c=192 ft=tread ct=roofing wt=rigwall lt=rigwall light=0.69 tint=1,1,1
+
+# --- r21: raised dais
+rect r21 640 -2080 1152 -1504 f=-48 c=240 ft=grating ct=roofing wt=rigwall lt=rigwall light=0.56 tint=1,1,1
+rect s13 792 -1864 1000 -1720 in=r21 f=16 ft=grating lt=machine
+rect s14 728 -1832 792 -1752 in=r21 fs=728,-1792,-48,792,-1792,16 ft=grating lt=machine
+rect s15 1000 -1832 1064 -1752 in=r21 fs=1064,-1792,-48,1000,-1792,16 ft=grating lt=machine
+rect s16 660 -2060 724 -1996 in=r21 f=16 ft=tread lt=corrred
+rect s17 724 -2060 788 -1996 in=r21 f=-16 ft=tread lt=corrred
+
+# --- m22: machinery
+rect m22 1536 -2080 2048 -1504 f=-32 c=160 ft=tread ct=roofing wt=corrred lt=corrred light=0.55 tint=1,1,1
+rect s18 1646 -1988 1938 -1932 in=m22 f=-8 ft=belt lt=machine scroll=-70,0
+rect s19 1646 -1652 1938 -1596 in=m22 f=-8 ft=belt lt=machine scroll=70,0
+pillar m22 1752 -1832 1832 -1752 machine
+
+# --- E23: way out
+poly E23 2528,-2016 2848,-2016 2912,-1952 2912,-1632 2848,-1568 2528,-1568 2464,-1632 2464,-1952 f=-32 c=388 ft=tread ct=sky wt=rigwall lt=tread light=0.80 tint=1,1,1
+rect s20 2648 -1832 2728 -1752 in=E23 f=-20 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E23 2552 -1928 2584 -1896 machine
+pillar E23 2552 -1688 2584 -1656 machine
+pillar E23 2792 -1928 2824 -1896 machine
+pillar E23 2792 -1688 2824 -1656 machine
+
+# --- x31: secret
+rect x31 768 -2816 1024 -2560 f=-48 c=240 ft=tread ct=roofing wt=rigwall lt=rigwall light=0.70 tint=1,1,1 secret
+stairs cS00o01 320 -64 544 64 e 4 0 -64 cs=320,0,136,544,0,72 ft=grating ct=roofing wt=rigwall light=0.54 tint=1,1,1
+stairs co01o02 1248 -64 1440 64 e 2 -64 -32 cs=1248,0,72,1440,0,104 ft=grating ct=roofing wt=rigwall light=0.50 tint=1,1,1
+rect do02k03 2144 -64 2160 64 f=-32 door=dsteel open=80  ft=grating wt=dsteel light=0.48 tint=1,1,1
+stairs co02k03 2160 -64 2400 64 e 4 -32 -96 cs=2160,0,104,2400,0,40 ft=grating ct=roofing wt=rigwall light=0.48 tint=1,1,1
+stairs co01m11 832 -672 960 -320 s 3 -64 -16 cs=896,-320,72,896,-672,120 ft=grating ct=roofing wt=rigwall light=0.54 tint=1,1,1
+stairs co02c12 1728 -608 1856 -320 s 4 -32 -96 cs=1792,-320,104,1792,-608,40 ft=grating ct=roofing wt=rigwall light=0.46 tint=1,1,1
+rect dm11r21 832 -1136 960 -1120 f=-16 door=dbrass open=96 stay key=brass ft=grating wt=dsteel light=0.46 tint=1,1,1
+stairs cm11r21 832 -1504 960 -1136 s 2 -16 -48 cs=896,-1136,120,896,-1504,88 ft=grating ct=roofing wt=rigwall light=0.46 tint=1,1,1
+stairs cl20r21 256 -1856 640 -1728 e 3 -96 -48 cs=256,-1792,40,640,-1792,88 ft=grating ct=roofing wt=rigwall light=0.53 tint=1,1,1
+stairs cr21m22 1152 -1856 1536 -1728 e 1 -48 -32 cs=1152,-1792,88,1536,-1792,104 ft=grating ct=roofing wt=rigwall light=0.46 tint=1,1,1
+rect cm22E23 2048 -1856 2464 -1728 f=-32 c=104 ft=grating ct=roofing wt=rigwall light=0.54 tint=1,1,1
+rect dr21x31 864 -2096 928 -2080 f=-48 door=rigwall open=64 quiet ft=grating wt=rigwall light=0.55 tint=1,1,1
+rect cr21x31 864 -2560 928 -2096 f=-48 c=88 ft=grating ct=roofing wt=rigwall light=0.55 tint=1,1,1
+
+start 0 0 0
+thing charges 268 132
+thing shells -159 -93
+thing sardines 1196 -268
+thing lamp 766 280
+thing lamp 1026 280
+thing stoker 722 -127 a=315
+thing stoker 1017 48 a=225
+thing shells 1041 -11
+thing rivets 1081 183
+thing sardines 793 -185
+thing sardines 598 274
+thing barrel 1058 -139
+thing rivets 2028 -204
+thing sardines 2028 204
+thing lamp 1662 280
+thing lamp 1922 280
+thing stoker 1655 -180 a=45
+thing drudge 1569 -273 a=0
+thing urchin 1597 -118 a=225
+thing charges 1481 -129
+thing rivets 1610 173
+thing sardines 1793 -94
+thing sardines 1843 -80
+thing barrel 2000 28
+thing brass 2688 0
+decal 2834 288 -20 swork 84 34 on=k03
+thing stoker 2874 164 a=225
+thing drudge 2860 -113 a=135
+thing drudge 2452 -103 a=45
+thing stoker 2912 195 a=270 g=ambk03
+take brass spawn:ambk03;msg:BRASS_KEY._AND_COMPANY.
+thing charges 2620 104
+thing rivets 2911 -227
+thing harpoons 2847 73
+thing sardines 2758 -145
+thing thermos 2603 -113
+thing barrel 2510 -219
+thing vest 2567 32
+thing urchin 994 -855 a=0
+thing urchin 1000 -964 a=135
+thing stoker 791 -951 a=45
+thing harpoons 1184 -1013
+thing charges 1190 -706
+thing medkit 671 -873
+thing medkit 1091 -874
+decal 1614 -1184 -20 sdanger 84 34 on=c12
+thing drudge 1643 -664 a=270
+thing drudge 1837 -1033 a=270
+thing drudge 1696 -888 a=45
+thing drudge 2048 -1005 a=180
+thing stoker 2075 -1082 a=315 g=enterc12
+enter c12 spawn:enterc12
+thing charges 1868 -768
+thing cells 1668 -948
+thing rivets 1898 -926
+thing sardines 1944 -1014
+thing sardines 1539 -658
+thing barrel 1794 -800
+thing vest 1591 -1130
+switch 0 -1568 -48 swoff 32 32 on=l20 texon=swon action=gate:g1
+thing drudge 102 -1831 a=225
+thing stoker -168 -1954 a=45
+thing snapper -1 -1751 a=270
+thing drudge -68 -1857 a=225 g=enterl20
+thing drudge -75 -1741 a=270 g=enterl20
+enter l20 spawn:enterl20
+thing charges 199 -1910
+thing cells -183 -1672
+thing charges 63 -1721
+thing thermos 116 -1927
+thing medkit 157 -1966
+thing barrel -116 -1786
+mask r21 s13 rail
+thing medkit 896 -1792
+thing sardines 692 -2028
+decal 718 -1504 28 swork 84 34 on=r21
+decal 1074 -1504 16 pipe 28 128 on=r21
+thing drudge 938 -1659 a=0
+thing urchin 696 -1687 a=270
+thing drudge 1049 -1955 a=135
+thing drudge 987 -1937 a=180
+thing charges 1087 -1582
+thing harpoons 887 -1966
+thing sardines 900 -1648
+thing sardines 919 -1922
+thing barrel 1036 -1544
+thing vest 1080 -1616
+decal 1614 -1504 32 pipe 28 128 on=m22
+decal 1970 -2080 44 sdanger 84 34 on=m22
+decal 2048 -1792 120 sexit 64 20 on=m22
+thing drudge 1893 -1748 a=270
+thing drudge 1974 -1900 a=180
+thing drudge 1977 -1626 a=315
+thing drudge 1976 -2029 a=315
+thing harpoons 1808 -1865
+thing shells 1799 -1914
+thing thermos 1717 -1782
+thing medkit 1681 -1554
+thing drudge 2640 -1859 a=270
+thing urchin 2619 -1712 a=225
+thing drudge 2578 -1819 a=90
+thing urchin 2681 -1698 a=0 g=enterE23
+thing drudge 2593 -1761 a=315 g=enterE23
+enter E23 spawn:enterE23
+thing cells 2686 -1870
+thing shells 2722 -1699
+thing charges 2601 -1870
+thing medkit 2796 -1715
+thing thermos 2751 -1798
+thing harpoons 836 -2748
+thing charges 956 -2748
+thing cells 836 -2628
+thing medkit 956 -2628
+checkpoint dm11r21
+mask cm22E23 E23 gate blocks gate=g1

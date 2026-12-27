@@ -1,0 +1,210 @@
+title Shift 19: FLARE STACK
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    k-g-S=h
+#    ......|
+#    K-mbo-c
+#    |...|..
+#    r...w..
+#    u......
+#    E......
+sky skystorm
+
+
+# --- k00: brass key
+poly k00 -160,-256 160,-256 256,-160 256,160 160,256 -160,256 -256,160 -256,-160 f=0 c=288 ft=grating ct=roofing wt=rigwall lt=rigwall light=0.67 tint=1,1,1
+rect s0 -40 -40 40 40 in=k00 f=24 ft=grating lt=machine light=0.95 pulse
+
+# --- g01: sunken pit
+poly g01 608,-320 1184,-320 1248,-256 1248,256 1184,320 608,320 544,256 544,-256 f=16 c=208 ft=tread ct=roofing wt=hallwall lt=hallwall light=0.70 tint=1,1,1
+rect s1 800 -216 992 216 in=g01 f=-40 ft=tread lt=machine light=0.51
+rect s2 736 -48 800 48 in=g01 fs=736,0,16,800,0,-40 ft=grating lt=machine
+rect s3 992 -48 1056 48 in=g01 fs=1056,0,16,992,0,-40 ft=grating lt=machine
+
+# --- S02: start
+poly S02 1536,-320 2048,-320 2144,-224 2144,224 2048,320 1536,320 1440,224 1440,-224 f=0 c=420 ft=tread ct=sky wt=rigwall lt=tread light=0.69 tint=1,1,1
+rect s4 1556 -204 1620 -140 in=S02 f=64 ft=tread lt=corrred
+rect s5 1620 -204 1684 -140 in=S02 f=32 ft=tread lt=corrred
+
+# --- h03: pillared hall
+poly h03 2464,-256 2912,-256 3008,-160 3008,160 2912,256 2464,256 2368,160 2368,-160 f=0 c=224 ft=tread ct=roofing wt=hallwall lt=hallwall light=0.73 tint=1,1,1
+pillar h03 2494 -162 2542 -114 machine
+pillar h03 2494 114 2542 162 machine
+pillar h03 2834 -162 2882 -114 machine
+pillar h03 2834 114 2882 162 machine
+rect s6 2632 -56 2744 56 in=h03 f=8 ft=grating lt=machine light=0.83
+
+# --- K10: blue key
+rect K10 -256 -1120 256 -672 f=-80 c=176 ft=tread ct=roofing wt=corrred lt=corrred light=0.55 tint=1,1,1
+rect s7 -40 -936 40 -856 in=K10 f=-56 ft=grating lt=machine light=0.95 pulse
+rect s8 -236 -1100 -172 -1036 in=K10 f=-16 ft=tread lt=corrred
+rect s9 -172 -1100 -108 -1036 in=K10 f=-48 ft=tread lt=corrred
+
+# --- m11: machinery
+poly m11 640,-1120 1152,-1120 1248,-1024 1248,-768 1152,-672 640,-672 544,-768 544,-1024 f=-80 c=176 ft=grating ct=roofing wt=rigwall lt=rigwall light=0.61 tint=1,1,1
+rect s10 654 -1060 1138 -1004 in=m11 f=-56 ft=belt lt=machine scroll=-70,0
+rect s11 654 -788 1138 -732 in=m11 f=-56 ft=belt lt=machine scroll=70,0
+pillar m11 856 -936 936 -856 machine
+
+# --- o12: outdoors
+poly o12 1504,-1216 2080,-1216 2144,-1152 2144,-640 2080,-576 1504,-576 1440,-640 1440,-1152 f=-32 c=388 ft=tread ct=sky wt=rigwall lt=tread light=0.76 tint=1,1,1
+rect s12 1524 -724 1588 -660 in=o12 f=32 ft=tread lt=corrred
+rect s13 1588 -724 1652 -660 in=o12 f=0 ft=tread lt=corrred
+rect s14 1996 -1132 2060 -1068 in=o12 f=32 ft=tread lt=corrred
+rect s15 1932 -1132 1996 -1068 in=o12 f=0 ft=tread lt=corrred
+rect s16 1682 -796 1812 -726 in=o12 f=28 ft=tread lt=corrred
+
+# --- c13: crate store
+poly c13 2464,-1184 2912,-1184 2976,-1120 2976,-672 2912,-608 2464,-608 2400,-672 2400,-1120 f=-32 c=160 ft=tread ct=roofing wt=hallwall lt=hallwall light=0.71 tint=1,1,1
+rect s17 2524 -1060 2588 -996 in=c13 f=64 ft=tread lt=corrred
+rect s18 2524 -796 2588 -732 in=c13 f=32 ft=tread lt=corrred
+rect s19 2788 -1060 2852 -996 in=c13 f=32 ft=tread lt=corrred
+
+# --- r20: raised dais
+rect r20 -352 -2112 352 -1472 f=-16 c=176 ft=grating ct=roofing wt=rigwall lt=rigwall light=0.68 tint=1,1,1
+rect s20 -104 -1864 104 -1720 in=r20 f=48 ft=grating lt=machine
+rect s21 -168 -1832 -104 -1752 in=r20 fs=-168,-1792,-16,-104,-1792,48 ft=grating lt=machine
+rect s22 104 -1832 168 -1752 in=r20 fs=168,-1792,-16,104,-1792,48 ft=grating lt=machine
+rect s23 268 -1556 332 -1492 in=r20 f=48 ft=tread lt=corrred
+rect s24 204 -1556 268 -1492 in=r20 f=16 ft=tread lt=corrred
+
+# --- w22: weapon
+rect w22 1472 -2016 2112 -1568 f=-32 c=160 ft=tread ct=roofing wt=rigwall lt=rigwall light=0.60 tint=1,1,1
+rect s25 1752 -1832 1832 -1752 in=w22 f=-8 ft=grating lt=machine light=0.95 pulse
+rect s26 2028 -1652 2092 -1588 in=w22 f=32 ft=tread lt=corrred
+rect s27 1964 -1652 2028 -1588 in=w22 f=0 ft=tread lt=corrred
+
+# --- E30: way out
+rect E30 -224 -2912 224 -2464 f=-64 c=224 ft=grating ct=roofing wt=rigwall lt=rigwall light=0.67 tint=1,1,1
+rect s28 -40 -2728 40 -2648 in=E30 f=-52 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E30 -136 -2824 -104 -2792 machine
+pillar E30 -136 -2584 -104 -2552 machine
+pillar E30 104 -2824 136 -2792 machine
+pillar E30 104 -2584 136 -2552 machine
+stairs ck00g01 256 -64 544 64 e 1 0 16 cs=256,0,136,544,0,152 ft=grating ct=roofing wt=rigwall light=0.48 tint=1,1,1
+stairs cg01S02 1248 -64 1440 64 e 1 16 0 cs=1248,0,152,1440,0,136 ft=grating ct=roofing wt=rigwall light=0.51 tint=1,1,1
+rect dS02h03 2144 -64 2160 64 f=0 door=dsteel open=112  ft=grating wt=dsteel light=0.54 tint=1,1,1
+rect cS02h03 2160 -64 2368 64 f=0 c=136 ft=grating ct=roofing wt=rigwall light=0.54 tint=1,1,1
+stairs ch03c13 2624 -608 2752 -256 s 2 0 -32 cs=2688,-256,136,2688,-608,104 ft=grating ct=roofing wt=rigwall light=0.48 tint=1,1,1
+rect cK10m11 256 -960 544 -832 f=-80 c=56 ft=grating ct=roofing wt=rigwall light=0.53 tint=1,1,1
+rect dm11o12 1248 -960 1264 -832 f=-80 door=dbrass open=32 stay key=brass ft=grating wt=dsteel light=0.46 tint=1,1,1
+stairs cm11o12 1264 -960 1440 -832 e 3 -80 -32 cs=1264,-896,56,1440,-896,104 ft=grating ct=roofing wt=rigwall light=0.46 tint=1,1,1
+rect co12c13 2144 -960 2400 -832 f=-32 c=104 ft=grating ct=roofing wt=rigwall light=0.47 tint=1,1,1
+stairs cK10r20 -64 -1472 64 -1120 s 4 -80 -16 cs=0,-1120,56,0,-1472,120 ft=grating ct=roofing wt=rigwall light=0.56 tint=1,1,1
+rect co12w22 1728 -1568 1856 -1216 f=-32 c=104 ft=grating ct=roofing wt=rigwall light=0.48 tint=1,1,1
+rect dr20E30 -64 -2128 64 -2112 f=-16 door=dblue open=96 stay key=blue ft=grating wt=dsteel light=0.50 tint=1,1,1
+stairs cr20E30 -64 -2464 64 -2128 s 3 -16 -64 cs=0,-2128,120,0,-2464,72 ft=grating ct=roofing wt=rigwall light=0.50 tint=1,1,1
+
+thing brass 0 0
+thing bellows 69 46 a=90
+thing urchin 174 109 a=315
+thing stoker -92 19 a=0 g=ambk00
+take brass spawn:ambk00;msg:BRASS_KEY._AND_COMPANY.
+thing harpoons -139 8
+thing harpoons -77 106
+thing charges 133 -4
+thing thermos 3 -123
+thing thermos -33 -77
+thing cells 896 -40
+decal 702 320 92 swork 84 34 on=g01
+decal 1090 -320 92 swork 84 34 on=g01
+thing stoker 1101 -132 a=225
+thing urchin 1033 228 a=315
+thing drudge 749 86 a=180
+thing shells 1038 -268
+thing harpoons 1050 136
+thing medkit 716 183
+thing medkit 1143 219
+start 1792 0 0
+thing rivets 1588 -172
+thing rivets 1644 149
+thing charges 1616 -38
+thing drudge 2844 32 a=0
+thing drudge 2440 170 a=135
+thing urchin 2863 88 a=315
+thing drudge 2478 189 a=45
+thing harpoons 2497 224
+thing shells 2529 -4
+thing sardines 2959 125
+thing thermos 2767 -11
+thing barrel 2755 108
+thing blue 0 -896
+thing charges -204 -1068
+decal -178 -672 -4 sdanger 84 34 on=K10
+thing urchin 141 -1012 a=90
+thing stoker -112 -971 a=180
+thing urchin 134 -1055 a=180
+thing urchin 218 -1076 a=225
+thing stoker 44 -994 a=0 g=ambK10
+thing drudge -213 -793 a=0 g=ambK10
+take blue spawn:ambK10;msg:BLUE_KEY._SOMETHING_NOTICED.
+thing harpoons 82 -816
+thing cells -148 -931
+thing cells 108 -765
+thing cells 89 -875
+thing sardines -151 -796
+thing sardines 18 -798
+thing bellows 995 -974 a=315
+thing snapper 1025 -846 a=45
+thing harpoons 1182 -1006
+thing rivets 973 -868
+thing thermos 975 -913
+thing medkit 1036 -941
+thing charges 1556 -692
+thing sardines 2028 -1100
+thing lamp 1662 -616
+thing lamp 1922 -616
+thing bellows 1734 -922 a=90
+thing urchin 1526 -1020 a=315
+thing rivets 1767 -948
+thing rivets 1518 -1145
+thing thermos 2102 -663
+thing thermos 1792 -686
+thing vest 1794 -892
+decal 2526 -608 32 pipe 28 128 on=c13
+decal 2850 -608 44 swork 84 34 on=c13
+thing drudge 2727 -882 a=135
+thing drudge 2639 -854 a=180
+thing drudge 2818 -960 a=180
+thing drudge 2744 -733 a=225
+thing cells 2475 -1081
+thing shells 2846 -850
+thing thermos 2853 -905
+thing thermos 2506 -1043
+thing barrel 2899 -1106
+mask r20 s20 rail
+thing medkit 0 -1792
+thing sardines 300 -1524
+decal -226 -1472 60 sdanger 84 34 on=r20
+decal 226 -1472 48 pipe 28 128 on=r20
+decal 0 -2112 136 sexit 64 20 on=r20
+thing urchin -146 -1636 a=315
+thing stoker 213 -1974 a=0
+thing drudge -46 -1947 a=315
+thing snapper -153 -1881 a=180
+thing shells 15 -1670
+thing rivets -103 -1698
+thing shells -312 -1647
+thing thermos 238 -1597
+thing medkit 179 -1987
+thing gun3 1792 -1792
+thing shells 2060 -1620
+decal 2002 -1568 32 pipe 28 128 on=w22
+thing drudge 1682 -1974 a=315
+thing drudge 1835 -1872 a=225
+thing drudge 1644 -1741 a=90
+thing urchin 1950 -1962 a=225
+thing rivets 1818 -1705
+thing charges 1565 -1944
+thing thermos 1713 -1847
+thing thermos 2054 -1675
+decal -162 -2912 12 swork 84 34 on=E30
+thing stoker 106 -2686 a=135
+thing urchin 186 -2576 a=315
+thing urchin 101 -2727 a=180
+thing charges -105 -2616
+thing shells 172 -2502
+thing sardines 106 -2520
+thing medkit -98 -2518
+thing vest 48 -2581
+checkpoint dm11o12
+checkpoint dr20E30

@@ -1,0 +1,177 @@
+title Shift 9: THE ICE HOUSE
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    S=v-v-k
+#    ..|.|..
+#    x?m.v..
+#    ....b..
+#    ..h-g-E
+sky skystorm
+
+
+# --- S00: start
+poly S00 -288,-256 288,-256 352,-192 352,192 288,256 -288,256 -352,192 -352,-192 f=0 c=420 ft=concrete ct=sky wt=corr lt=concrete light=0.80 tint=0.84,0.98,1.2
+rect s0 -268 108 -204 172 in=S00 f=64 ft=cratetop lt=carcass
+rect s1 -204 108 -140 172 in=S00 f=32 ft=cratetop lt=carcass
+
+# --- v01: vault
+rect v01 640 -320 1152 320 f=48 c=336 ft=icefloor ct=ice wt=ice lt=ice light=0.62 tint=0.84,0.98,1.2 icy
+pillar v01 736 -180 784 180 carcass
+pillar v01 1008 -180 1056 180 carcass
+
+# --- v02: vault
+poly v02 1568,-288 2016,-288 2080,-224 2080,224 2016,288 1568,288 1504,224 1504,-224 f=-32 c=160 ft=icefloor ct=roofing wt=ice lt=ice light=0.63 tint=0.84,0.98,1.2 icy
+pillar v02 1616 -164 1664 164 carcass
+pillar v02 1920 -164 1968 164 carcass
+
+# --- k03: brass key
+poly k03 2496,-256 2880,-256 2944,-192 2944,192 2880,256 2496,256 2432,192 2432,-192 f=-80 c=112 ft=icefloor ct=ice wt=ice lt=ice light=0.67 tint=0.84,0.98,1.2
+rect s2 2648 -40 2728 40 in=k03 f=-56 ft=icefloor lt=carcass light=0.95 pulse
+
+# --- x10: secret
+rect x10 -128 -1024 128 -768 f=64 c=288 ft=icefloor ct=ice wt=ice lt=ice light=0.59 tint=0.84,0.98,1.2 secret
+
+# --- m11: machinery
+poly m11 640,-1184 1152,-1184 1216,-1120 1216,-672 1152,-608 640,-608 576,-672 576,-1120 f=64 c=288 ft=icefloor ct=ice wt=tile lt=tile light=0.66 tint=0.84,0.98,1.2
+rect s3 686 -1092 1106 -1036 in=m11 f=88 ft=belt lt=machine scroll=-70,0
+rect s4 686 -756 1106 -700 in=m11 f=88 ft=belt lt=machine scroll=70,0
+rect s5 852 -940 940 -852 in=m11 f=72 crush=78,214 ft=hazard lt=hazard
+
+# --- v12: vault
+poly v12 1632,-1184 1952,-1184 2048,-1088 2048,-704 1952,-608 1632,-608 1536,-704 1536,-1088 f=-80 c=144 ft=icefloor ct=ice wt=ice lt=ice light=0.60 tint=0.84,0.98,1.2 icy
+pillar v12 1632 -1060 1680 -732 carcass
+pillar v12 1904 -1060 1952 -732 carcass
+
+# --- h21: pillared hall
+rect h21 608 -2112 1184 -1472 f=0 c=192 ft=checker ct=ice wt=ice lt=ice light=0.72 tint=0.84,0.98,1.2
+pillar h21 718 -1986 766 -1938 carcass
+pillar h21 718 -1646 766 -1598 carcass
+pillar h21 1026 -1986 1074 -1938 carcass
+pillar h21 1026 -1646 1074 -1598 carcass
+rect s6 840 -1848 952 -1736 in=h21 f=8 ft=icefloor lt=carcass light=0.86
+
+# --- g22: sunken pit
+rect g22 1536 -2048 2048 -1536 f=-16 c=208 ft=checker ct=ice wt=ice lt=ice light=0.72 tint=0.84,0.98,1.2
+rect s7 1696 -1944 1888 -1640 in=g22 f=-72 ft=checker lt=carcass light=0.53
+rect s8 1632 -1840 1696 -1744 in=g22 fs=1632,-1792,-16,1696,-1792,-72 ft=icefloor lt=carcass
+rect s9 1888 -1840 1952 -1744 in=g22 fs=1952,-1792,-16,1888,-1792,-72 ft=icefloor lt=carcass
+
+# --- E23: way out
+rect E23 2464 -2016 2912 -1568 f=-96 c=324 ft=concrete ct=sky wt=corr lt=concrete light=0.65 tint=0.84,0.98,1.2
+rect s10 2648 -1832 2728 -1752 in=E23 f=-84 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E23 2552 -1928 2584 -1896 carcass
+pillar E23 2552 -1688 2584 -1656 carcass
+pillar E23 2792 -1928 2824 -1896 carcass
+pillar E23 2792 -1688 2824 -1656 carcass
+rect dS00v01 352 -64 368 64 f=0 door=dsteel open=112  ft=icefloor wt=dsteel light=0.50 tint=0.84,0.98,1.2
+stairs cS00v01 368 -64 640 64 e 3 0 48 cs=368,0,136,640,0,184 ft=icefloor ct=ice wt=ice light=0.50 tint=0.84,0.98,1.2
+stairs cv01v02 1152 -64 1504 64 e 5 48 -32 cs=1152,0,184,1504,0,104 ft=icefloor ct=ice wt=ice light=0.58 tint=0.84,0.98,1.2
+stairs cv02k03 2080 -64 2432 64 e 3 -32 -80 cs=2080,0,104,2432,0,56 ft=icefloor ct=ice wt=ice light=0.59 tint=0.84,0.98,1.2
+stairs cv01m11 832 -608 960 -320 s 1 48 64 cs=896,-320,184,896,-608,200 ft=icefloor ct=ice wt=ice light=0.57 tint=0.84,0.98,1.2
+stairs cv02v12 1728 -608 1856 -288 s 3 -32 -80 cs=1792,-288,104,1792,-608,56 ft=icefloor ct=ice wt=ice light=0.58 tint=0.84,0.98,1.2
+rect dx10m11 560 -928 576 -864 f=64 door=tile open=176 quiet ft=icefloor wt=tile light=0.52 tint=0.84,0.98,1.2
+rect cx10m11 128 -928 560 -864 f=64 c=200 ft=icefloor ct=ice wt=tile light=0.52 tint=0.84,0.98,1.2
+rect dv12g22 1728 -1200 1856 -1184 f=-80 door=dbrass open=32 stay key=brass ft=icefloor wt=dsteel light=0.57 tint=0.84,0.98,1.2
+stairs cv12g22 1728 -1536 1856 -1200 s 4 -80 -16 cs=1792,-1200,56,1792,-1536,120 ft=icefloor ct=ice wt=ice light=0.57 tint=0.84,0.98,1.2
+stairs ch21g22 1184 -1856 1536 -1728 e 1 0 -16 cs=1184,-1792,136,1536,-1792,120 ft=icefloor ct=ice wt=ice light=0.53 tint=0.84,0.98,1.2
+stairs cg22E23 2048 -1856 2464 -1728 e 5 -16 -96 cs=2048,-1792,120,2464,-1792,40 ft=icefloor ct=ice wt=ice light=0.60 tint=0.84,0.98,1.2
+
+start 0 0 0
+thing sardines -236 140
+thing charges 256 192
+thing harpoons -238 -55
+decal 718 -320 124 swork 84 34 on=v01
+decal 1074 320 124 scold 84 34 on=v01
+thing fish 856 -90 z=148
+thing fish 936 90 z=148
+thing snapper 913 -99 a=180
+thing lampray 1104 266 a=45
+thing snapper 962 -21 a=0
+thing charges 969 -212
+thing cells 676 175
+thing sardines 912 53
+thing thermos 929 110
+decal 1630 288 44 swork 84 34 on=v02
+decal 1954 288 44 swork 84 34 on=v02
+thing fish 1752 -90 z=68
+thing fish 1832 90 z=68
+thing lampray 1718 130 a=135
+thing snapper 1574 -230 a=225
+thing drudge 1634 200 a=90
+thing charges 1974 -235
+thing charges 1722 -18
+thing sardines 1972 230
+thing sardines 1698 -163
+thing barrel 1802 -57
+thing brass 2688 0
+decal 2542 256 -4 scold 84 34 on=k03
+decal 2834 256 -4 swork 84 34 on=k03
+thing snapper 2473 -117 a=90
+thing lampray 2515 175 a=0
+thing drudge 2910 121 a=315
+thing snapper 2574 84 a=225 g=ambk03
+thing drudge 2548 -154 a=90 g=ambk03
+take brass spawn:ambk03;msg:BRASS_KEY._AND_COMPANY.
+thing cells 2796 -115
+thing cells 2762 -43
+thing cells 2767 61
+thing sardines 2832 86
+thing sardines 2773 125
+thing barrel 2672 -88
+thing vest 2577 193
+thing cells -60 -956
+thing medkit 60 -956
+thing vest -60 -836
+thing harpoons 60 -836
+decal 718 -608 140 swork 84 34 on=m11
+decal 1074 -608 128 pipe 28 128 on=m11
+thing snapper 970 -899 a=135
+thing drudge 724 -1146 a=225
+thing drudge 1008 -1012 a=135
+thing snapper 668 -790 a=315
+thing shells 785 -1003
+thing shells 910 -975
+thing medkit 745 -786
+thing thermos 915 -805
+thing barrel 1079 -880
+thing fish 1752 -986 z=20
+thing fish 1832 -806 z=20
+thing snapper 1717 -794 a=180
+thing drudge 1809 -1018 a=90
+thing drudge 1760 -794 a=0
+thing snapper 1809 -964 a=225
+thing rivets 1613 -1037
+thing shells 1842 -898
+thing medkit 2007 -1014
+thing thermos 1882 -755
+thing barrel 1866 -855
+thing vest 1714 -966
+decal 702 -1472 64 pipe 28 128 on=h21
+decal 1090 -1472 76 scold 84 34 on=h21
+thing lampray 966 -1999 a=90
+thing lampray 792 -1747 a=135
+thing shells 705 -2050
+thing charges 1097 -1505
+thing sardines 1065 -1867
+thing thermos 785 -2040
+thing barrel 657 -1596
+thing cells 1792 -1832
+decal 1614 -2048 48 pipe 28 128 on=g22
+decal 1970 -1536 48 pipe 28 128 on=g22
+decal 2048 -1792 136 sexit 64 20 on=g22
+thing drudge 1654 -1683 a=180
+thing snapper 1581 -1623 a=180
+thing drudge 1625 -1988 a=45
+thing drudge 1609 -1574 a=90
+thing shells 1962 -1654
+thing cells 1616 -1684
+thing sardines 1922 -1695
+thing sardines 1914 -1985
+thing snapper 2579 -1819 a=180
+thing drudge 2611 -1743 a=90
+thing snapper 2858 -1931 a=315
+thing shells 2800 -1791
+thing harpoons 2525 -1963
+thing thermos 2803 -1960
+thing sardines 2622 -1852
+thing barrel 2765 -1722
+checkpoint dv12g22

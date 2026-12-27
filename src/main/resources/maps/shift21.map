@@ -1,0 +1,209 @@
+title Shift 21: CHOIR OF PILLARS
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    lGh-h=K
+#    |.|.|.|
+#    S-h-h.w
+#    ..b.|..
+#    ..r.k..
+#    ..u....
+#    ..E....
+sky skydeep
+
+
+# --- l00: gate lever
+rect l00 -352 -224 352 224 f=-64 c=160 ft=templefloor ct=templefloor wt=temple lt=temple light=0.65 tint=0.85,1.1,1.05
+rect s0 268 140 332 204 in=l00 f=0 ft=templefloor lt=temple
+rect s1 204 140 268 204 in=l00 f=-32 ft=templefloor lt=temple
+
+# --- h01: pillared hall
+rect h01 640 -224 1152 224 f=-64 c=192 ft=templefloor ct=templefloor wt=temple lt=temple light=0.58 tint=0.85,1.1,1.05
+pillar h01 726 -154 790 -90 temple
+pillar h01 726 90 790 154 temple
+pillar h01 1002 -154 1066 -90 temple
+pillar h01 1002 90 1066 154 temple
+
+# --- h02: pillared hall
+poly h02 1568,-224 2016,-224 2112,-128 2112,128 2016,224 1568,224 1472,128 1472,-128 f=-64 c=128 ft=templefloor ct=concrete wt=temple lt=temple light=0.54 tint=0.85,1.1,1.05
+pillar h02 1598 -146 1646 -98 temple
+pillar h02 1598 98 1646 146 temple
+pillar h02 1938 -146 1986 -98 temple
+pillar h02 1938 98 1986 146 temple
+rect s2 1736 -56 1848 56 in=h02 f=-56 ft=templefloor lt=temple light=0.81
+
+# --- K03: blue key
+rect K03 2336 -224 3040 224 f=0 c=192 ft=templefloor ct=templefloor wt=temple lt=temple light=0.59 tint=0.85,1.1,1.05
+rect s3 2648 -40 2728 40 in=K03 f=24 ft=templefloor lt=temple light=0.95 pulse
+rect s4 2356 -204 2420 -140 in=K03 f=64 ft=templefloor lt=temple
+rect s5 2420 -204 2484 -140 in=K03 f=32 ft=templefloor lt=temple
+
+# --- S10: start
+rect S10 -352 -1184 352 -608 f=0 c=420 ft=templefloor ct=sky wt=temple lt=templefloor light=0.58 tint=0.85,1.1,1.05
+rect s6 -332 -1164 -268 -1100 in=S10 f=64 ft=templefloor lt=temple
+rect s7 -268 -1164 -204 -1100 in=S10 f=32 ft=templefloor lt=temple
+
+# --- h11: pillared hall
+rect h11 640 -1216 1152 -576 f=-80 c=112 ft=templefloor ct=concrete wt=temple lt=temple light=0.68 tint=0.85,1.1,1.05
+pillar h11 734 -1090 782 -1042 temple
+pillar h11 734 -750 782 -702 temple
+pillar h11 1010 -1090 1058 -1042 temple
+pillar h11 1010 -750 1058 -702 temple
+rect s8 840 -952 952 -840 in=h11 f=-72 ft=templefloor lt=temple light=0.81
+
+# --- h12: pillared hall
+rect h12 1440 -1152 2144 -640 f=-80 c=144 ft=templefloor ct=templefloor wt=temple lt=temple light=0.59 tint=0.85,1.1,1.05
+pillar h12 1574 -1066 1638 -1002 temple
+pillar h12 1574 -790 1638 -726 temple
+pillar h12 1946 -1066 2010 -1002 temple
+pillar h12 1946 -790 2010 -726 temple
+
+# --- w13: weapon
+poly w13 2464,-1184 2912,-1184 3008,-1088 3008,-704 2912,-608 2464,-608 2368,-704 2368,-1088 f=32 c=288 ft=templefloor ct=templefloor wt=temple lt=temple light=0.67 tint=0.85,1.1,1.05
+rect s9 2648 -936 2728 -856 in=w13 f=56 ft=templefloor lt=temple light=0.95 pulse
+rect s10 2828 -788 2892 -724 in=w13 f=96 ft=templefloor lt=temple
+rect s11 2764 -788 2828 -724 in=w13 f=64 ft=templefloor lt=temple
+
+# --- r21: raised dais
+poly r21 736,-2080 1056,-2080 1152,-1984 1152,-1600 1056,-1504 736,-1504 640,-1600 640,-1984 f=-32 c=224 ft=templefloor ct=templefloor wt=temple lt=temple light=0.64 tint=0.85,1.1,1.05
+rect s12 792 -1864 1000 -1720 in=r21 f=32 ft=templefloor lt=temple
+rect s13 728 -1832 792 -1752 in=r21 fs=728,-1792,-32,792,-1792,32 ft=templefloor lt=temple
+rect s14 1000 -1832 1064 -1752 in=r21 fs=1064,-1792,-32,1000,-1792,32 ft=templefloor lt=temple
+
+# --- k22: brass key
+rect k22 1536 -2080 2048 -1504 f=-80 c=208 ft=templefloor ct=concrete wt=sewer lt=sewer light=0.69 tint=0.85,1.1,1.05
+rect s15 1752 -1832 1832 -1752 in=k22 f=-56 ft=templefloor lt=temple light=0.95 pulse
+rect s16 1964 -2060 2028 -1996 in=k22 f=-16 ft=templefloor lt=temple
+rect s17 1900 -2060 1964 -1996 in=k22 f=-48 ft=templefloor lt=temple
+
+# --- E31: way out
+poly E31 736,-2912 1056,-2912 1120,-2848 1120,-2528 1056,-2464 736,-2464 672,-2528 672,-2848 f=-112 c=112 ft=templefloor ct=concrete wt=temple lt=temple light=0.55 tint=0.85,1.1,1.05
+rect s18 856 -2728 936 -2648 in=E31 f=-100 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E31 760 -2824 792 -2792 temple
+pillar E31 760 -2584 792 -2552 temple
+pillar E31 1000 -2824 1032 -2792 temple
+pillar E31 1000 -2584 1032 -2552 temple
+rect cl00h01 352 -64 640 64 f=-64 c=72 ft=templefloor ct=concrete wt=temple light=0.52 tint=0.85,1.1,1.05
+rect ch01h02 1152 -64 1472 64 f=-64 c=72 ft=templefloor ct=concrete wt=temple light=0.47 tint=0.85,1.1,1.05
+rect dh02K03 2112 -64 2128 64 f=-64 door=dsteel open=48  ft=templefloor wt=dsteel light=0.48 tint=0.85,1.1,1.05
+stairs ch02K03 2128 -64 2336 64 e 4 -64 0 cs=2128,0,72,2336,0,136 ft=templefloor ct=concrete wt=temple light=0.48 tint=0.85,1.1,1.05
+stairs cl00S10 -64 -608 64 -224 s 4 -64 0 cs=0,-224,72,0,-608,136 ft=templefloor ct=concrete wt=temple light=0.46 tint=0.85,1.1,1.05
+stairs ch01h11 832 -576 960 -224 s 1 -64 -80 cs=896,-224,72,896,-576,56 ft=templefloor ct=concrete wt=temple light=0.48 tint=0.85,1.1,1.05
+stairs ch02h12 1728 -640 1856 -224 s 1 -64 -80 cs=1792,-224,72,1792,-640,56 ft=templefloor ct=concrete wt=temple light=0.45 tint=0.85,1.1,1.05
+stairs cK03w13 2624 -608 2752 -224 s 2 0 32 cs=2688,-224,136,2688,-608,168 ft=templefloor ct=concrete wt=temple light=0.46 tint=0.85,1.1,1.05
+stairs cS10h11 352 -960 640 -832 e 5 0 -80 cs=352,-896,136,640,-896,56 ft=templefloor ct=concrete wt=temple light=0.48 tint=0.85,1.1,1.05
+rect ch11h12 1152 -960 1440 -832 f=-80 c=56 ft=templefloor ct=concrete wt=temple light=0.53 tint=0.85,1.1,1.05
+rect dh11r21 832 -1232 960 -1216 f=-80 door=dbrass open=32 stay key=brass ft=templefloor wt=dsteel light=0.51 tint=0.85,1.1,1.05
+stairs ch11r21 832 -1504 960 -1232 s 3 -80 -32 cs=896,-1232,56,896,-1504,104 ft=templefloor ct=concrete wt=temple light=0.51 tint=0.85,1.1,1.05
+rect ch12k22 1728 -1504 1856 -1152 f=-80 c=56 ft=templefloor ct=concrete wt=temple light=0.55 tint=0.85,1.1,1.05
+rect dr21E31 832 -2096 960 -2080 f=-32 door=dblue open=80 stay key=blue ft=templefloor wt=dsteel light=0.55 tint=0.85,1.1,1.05
+stairs cr21E31 832 -2464 960 -2096 s 5 -32 -112 cs=896,-2096,104,896,-2464,24 ft=templefloor ct=concrete wt=temple light=0.55 tint=0.85,1.1,1.05
+
+switch 0 224 -16 swoff 32 32 on=l00 texon=swon action=gate:g1
+thing shells 300 172
+decal 226 -224 12 stide 84 34 on=l00
+thing drudge 163 -18 a=180
+thing urchin -106 -176 a=225
+thing snapper -198 59 a=0
+thing drudge 181 -172 a=225
+thing rivets -126 26
+thing harpoons 166 93
+thing sardines -201 139
+thing thermos -146 -91
+decal 718 -224 12 stide 84 34 on=h01
+thing bellows 695 140 a=0
+thing urchin 881 -18 a=225
+thing harpoons 827 102
+thing cells 962 -58
+thing thermos 688 -118
+thing thermos 1033 193
+thing barrel 984 -3
+thing lampray 2056 132 a=0
+thing drudge 2012 -159 a=180
+thing drudge 1594 6 a=90
+thing drudge 1815 94 a=225
+thing shells 1747 -106
+thing cells 1980 56
+thing shells 1936 -19
+thing thermos 1971 -31
+thing thermos 1507 -122
+thing barrel 1908 -157
+thing vest 1871 -80
+thing blue 2688 0
+thing rivets 2388 -172
+decal 2914 224 76 stide 84 34 on=K03
+thing urchin 2506 138 a=225
+thing bellows 2548 -91 a=0
+thing urchin 2910 32 a=180 g=ambK03
+thing drudge 2418 181 a=45 g=ambK03
+thing drudge 2580 123 a=45 g=ambK03
+take blue spawn:ambK03;msg:BLUE_KEY._SOMETHING_NOTICED.
+thing rivets 2532 84
+thing cells 2961 101
+thing harpoons 2889 -111
+thing harpoons 2804 -176
+thing thermos 2983 -117
+thing medkit 3000 128
+start 0 -896 0
+thing rivets -300 -1132
+thing harpoons 32 -975
+thing charges 150 -831
+decal 718 -576 -4 stide 84 34 on=h11
+decal 1074 -1216 -4 stide 84 34 on=h11
+thing lampray 1040 -674 a=0
+thing lampray 717 -652 a=180
+thing snapper 1017 -996 a=45
+thing rivets 680 -750
+thing harpoons 1081 -744
+thing sardines 939 -1075
+thing sardines 827 -1105
+decal 1566 -1152 -4 stide 84 34 on=h12
+decal 2018 -640 -4 stide 84 34 on=h12
+thing lampray 2012 -863 a=0
+thing lampray 1868 -763 a=315
+thing snapper 1708 -943 a=0
+thing cells 1705 -803
+thing cells 2029 -763
+thing thermos 1662 -689
+thing thermos 1541 -1114
+thing gun3 2688 -896
+thing sardines 2860 -756
+decal 2526 -1184 108 stide 84 34 on=w13
+thing urchin 2837 -664 a=270
+thing lampray 2847 -931 a=45
+thing urchin 2798 -894 a=45
+thing urchin 2468 -1050 a=45
+thing harpoons 2869 -653
+thing shells 2486 -1148
+thing thermos 2906 -1027
+thing medkit 2679 -1062
+thing charges 896 -1792
+decal 896 -2080 120 sexit 64 20 on=r21
+thing drudge 718 -1990 a=270
+thing bellows 881 -1919 a=225
+thing rivets 750 -1886
+thing cells 1046 -1556
+thing harpoons 1027 -1961
+thing sardines 872 -1643
+thing thermos 796 -1982
+thing brass 1792 -1792
+thing charges 1996 -2028
+thing drudge 1772 -1679 a=0
+thing bellows 1939 -1913 a=180
+thing drudge 1687 -1954 a=135 g=ambk22
+thing lampray 1630 -1948 a=270 g=ambk22
+take brass spawn:ambk22;msg:BRASS_KEY._AND_COMPANY.
+thing charges 1690 -1599
+thing charges 1846 -1707
+thing shells 1904 -1703
+thing harpoons 1984 -1663
+thing medkit 1928 -1846
+thing medkit 1809 -1734
+thing vest 1583 -1902
+thing bellows 796 -2726 a=225
+thing shells 753 -2844
+thing harpoons 812 -2653
+thing sardines 795 -2873
+thing thermos 1014 -2507
+thing vest 1057 -2568
+mask cl00h01 h01 gate blocks gate=g1
+checkpoint dh11r21
+checkpoint dr21E31

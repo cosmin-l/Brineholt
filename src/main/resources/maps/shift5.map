@@ -1,0 +1,208 @@
+title Shift 5: CUSTOMS HOUSE
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    S-b=h-k
+#    ..|.|..
+#    ..o.p?x
+#    ..b....
+#    K-m=c..
+#    ....u..
+#    ....g-E
+sky sky
+
+
+# --- S00: start
+poly S00 -192,-256 192,-256 288,-160 288,160 192,256 -192,256 -288,160 -288,-160 f=0 c=420 ft=asphalt ct=sky wt=facade lt=asphalt light=0.67 tint=1.08,0.98,0.88
+
+# --- b01: lounge
+poly b01 704,-256 1088,-256 1184,-160 1184,160 1088,256 704,256 608,160 608,-160 f=-32 c=256 ft=carpet ct=plaster wt=brick lt=brick light=0.61 tint=1.08,0.98,0.88
+rect s0 708 126 796 156 in=b01 f=8 ft=counter lt=counter
+rect s1 1000 -156 1064 -106 in=b01 f=-4 ft=felt lt=counter
+rect s2 728 -156 792 -106 in=b01 f=-4 ft=counter lt=counter
+
+# --- h02: pillared hall
+rect h02 1472 -320 2112 320 f=-80 c=112 ft=floorwood ct=plaster wt=barwall lt=barwall light=0.71 tint=1.08,0.98,0.88
+pillar h02 1598 -194 1646 -146 brickdark
+pillar h02 1598 146 1646 194 brickdark
+pillar h02 1938 -194 1986 -146 brickdark
+pillar h02 1938 146 1986 194 brickdark
+
+# --- k03: brass key
+poly k03 2464,-320 2912,-320 2976,-256 2976,256 2912,320 2464,320 2400,256 2400,-256 f=-128 c=128 ft=concrete ct=beams wt=barwall lt=barwall light=0.53 tint=1.08,0.98,0.88
+rect s3 2648 -40 2728 40 in=k03 f=-104 ft=floorwood lt=brickdark light=0.95 pulse
+
+# --- o11: outdoors
+rect o11 544 -1216 1248 -576 f=16 c=436 ft=asphalt ct=sky wt=facade lt=asphalt light=0.67 tint=1.08,0.98,0.88
+rect s4 1164 -1196 1228 -1132 in=o11 f=80 ft=cratetop lt=crate
+rect s5 1100 -1196 1164 -1132 in=o11 f=48 ft=cratetop lt=crate
+rect s6 1164 -660 1228 -596 in=o11 f=80 ft=cratetop lt=crate
+rect s7 1100 -660 1164 -596 in=o11 f=48 ft=cratetop lt=crate
+
+# --- p12: pool
+rect p12 1440 -1216 2144 -576 f=-144 c=80 ft=carpet ct=beams wt=barwall lt=barwall light=0.60 tint=1.08,0.98,0.88
+rect s8 1556 -1104 2028 -688 in=p12 f=-164 ft=slime lt=brickdark wade pulse light=0.74
+rect s9 1744 -936 1840 -856 in=s8 f=-140 ft=floorwood lt=brickdark
+
+# --- x13: secret
+rect x13 2560 -1024 2816 -768 f=-144 c=80 ft=concrete ct=plaster wt=barwall lt=barwall light=0.55 tint=1.08,0.98,0.88 secret
+
+# --- K20: blue key
+poly K20 -192,-2080 192,-2080 288,-1984 288,-1600 192,-1504 -192,-1504 -288,-1600 -288,-1984 f=80 c=304 ft=concrete ct=plaster wt=brick lt=brick light=0.59 tint=1.08,0.98,0.88
+rect s10 -40 -1832 40 -1752 in=K20 f=104 ft=floorwood lt=brickdark light=0.95 pulse
+
+# --- m21: machinery
+poly m21 704,-2048 1088,-2048 1152,-1984 1152,-1600 1088,-1536 704,-1536 640,-1600 640,-1984 f=16 c=208 ft=floorwood ct=beams wt=brick lt=brick light=0.64 tint=1.08,0.98,0.88
+rect s11 750 -1972 1042 -1916 in=m21 f=40 ft=belt lt=machine scroll=-70,0
+rect s12 750 -1668 1042 -1612 in=m21 f=40 ft=belt lt=machine scroll=70,0
+rect s13 852 -1836 940 -1748 in=m21 f=24 crush=30,166 ft=hazard lt=hazard
+
+# --- c22: crate store
+poly c22 1536,-2048 2048,-2048 2144,-1952 2144,-1632 2048,-1536 1536,-1536 1440,-1632 1440,-1952 f=-64 c=224 ft=carpet ct=beams wt=brick lt=brick light=0.60 tint=1.08,0.98,0.88
+
+# --- g32: sunken pit
+rect g32 1536 -2976 2048 -2400 f=-48 c=144 ft=concrete ct=plaster wt=officewall lt=officewall light=0.63 tint=1.08,0.98,0.88
+rect s14 1696 -2872 1888 -2504 in=g32 f=-104 ft=carpet lt=brickdark light=0.50
+rect s15 1632 -2736 1696 -2640 in=g32 fs=1632,-2688,-48,1696,-2688,-104 ft=concrete lt=brickdark
+rect s16 1888 -2736 1952 -2640 in=g32 fs=1952,-2688,-48,1888,-2688,-104 ft=concrete lt=brickdark
+
+# --- E33: way out
+rect E33 2464 -2912 2912 -2464 f=-64 c=160 ft=carpet ct=plaster wt=brick lt=brick light=0.56 tint=1.08,0.98,0.88
+rect s17 2648 -2728 2728 -2648 in=E33 f=-52 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E33 2552 -2824 2584 -2792 brickdark
+pillar E33 2552 -2584 2584 -2552 brickdark
+pillar E33 2792 -2824 2824 -2792 brickdark
+pillar E33 2792 -2584 2824 -2552 brickdark
+stairs cS00b01 288 -64 608 64 e 2 0 -32 cs=288,0,136,608,0,104 ft=concrete ct=beams wt=brickdark light=0.51 tint=1.08,0.98,0.88
+rect db01h02 1184 -64 1200 64 f=-32 door=dwood open=80  ft=concrete wt=dwood light=0.56 tint=1.08,0.98,0.88
+stairs cb01h02 1200 -64 1472 64 e 3 -32 -80 cs=1200,0,104,1472,0,56 ft=concrete ct=beams wt=brickdark light=0.56 tint=1.08,0.98,0.88
+stairs ch02k03 2112 -64 2400 64 e 3 -80 -128 cs=2112,0,56,2400,0,8 ft=concrete ct=beams wt=brickdark light=0.46 tint=1.08,0.98,0.88
+stairs cb01o11 832 -576 960 -256 s 3 -32 16 cs=896,-256,104,896,-576,152 ft=concrete ct=beams wt=brickdark light=0.53 tint=1.08,0.98,0.88
+stairs ch02p12 1728 -576 1856 -320 s 4 -80 -144 cs=1792,-320,56,1792,-576,-8 ft=concrete ct=beams wt=brickdark light=0.52 tint=1.08,0.98,0.88
+rect dp12x13 2144 -928 2160 -864 f=-144 door=barwall open=-32 quiet ft=concrete wt=barwall light=0.49 tint=1.08,0.98,0.88
+rect cp12x13 2160 -928 2560 -864 f=-144 c=-8 ft=concrete ct=beams wt=barwall light=0.49 flicker tint=1.08,0.98,0.88
+rect do11m21 832 -1232 960 -1216 f=16 door=dbrass open=128 stay key=brass ft=concrete wt=dwood light=0.51 tint=1.08,0.98,0.88
+rect co11m21 832 -1536 960 -1232 f=16 c=152 ft=concrete ct=beams wt=brickdark light=0.51 tint=1.08,0.98,0.88
+stairs cK20m21 288 -1856 640 -1728 e 4 80 16 cs=288,-1792,216,640,-1792,152 ft=concrete ct=beams wt=brickdark light=0.56 tint=1.08,0.98,0.88
+rect dm21c22 1152 -1856 1168 -1728 f=16 door=dwood open=128  ft=concrete wt=dwood light=0.50 tint=1.08,0.98,0.88
+stairs cm21c22 1168 -1856 1440 -1728 e 5 16 -64 cs=1168,-1792,152,1440,-1792,72 ft=concrete ct=beams wt=brickdark light=0.50 tint=1.08,0.98,0.88
+rect dc22g32 1728 -2064 1856 -2048 f=-64 door=dblue open=48 stay key=blue ft=concrete wt=dwood light=0.55 tint=1.08,0.98,0.88
+stairs cc22g32 1728 -2400 1856 -2064 s 1 -64 -48 cs=1792,-2064,72,1792,-2400,88 ft=concrete ct=beams wt=brickdark light=0.55 tint=1.08,0.98,0.88
+stairs cg32E33 2048 -2752 2464 -2624 e 1 -48 -64 cs=2048,-2688,88,2464,-2688,72 ft=concrete ct=beams wt=brickdark light=0.47 tint=1.08,0.98,0.88
+
+start 0 0 0
+thing shells 200 -150
+thing charges -209 190
+thing stool 724 110
+thing stool 768 110
+thing bottle 738 141 z=8
+thing brew 1080 132
+thing drudge 674 -174 a=0
+thing snapper 767 -84 a=225
+thing drudge 856 121 a=0
+thing charges 859 -101
+thing charges 944 16
+thing sardines 752 214
+thing thermos 1013 -10
+decal 1582 320 -4 window 64 60 on=h02
+thing drudge 1610 226 a=270
+thing snapper 1669 115 a=180
+thing drudge 1512 -112 a=45
+thing harpoons 1853 6
+thing charges 1524 203
+thing medkit 1534 135
+thing thermos 1684 -125
+thing barrel 1907 167
+thing brass 2688 0
+decal 2526 -320 -52 sshift 84 34 on=k03
+decal 2850 -320 -52 sshift 84 34 on=k03
+thing drudge 2468 -266 a=180
+thing snapper 2873 -231 a=90
+thing drudge 2853 -83 a=270
+thing lampray 2751 -68 a=45 g=ambk03
+take brass spawn:ambk03;msg:BRASS_KEY._AND_COMPANY.
+thing harpoons 2630 183
+thing cells 2843 146
+thing harpoons 2582 -251
+thing thermos 2604 -24
+thing sardines 2776 75
+thing barrel 2489 -137
+thing vest 2631 63
+thing rivets 1196 -1164
+thing sardines 1196 -628
+thing lamp 766 -616
+thing lamp 1026 -616
+thing snapper 852 -907 a=0
+thing lampray 698 -893 a=135
+thing snapper 744 -1114 a=135
+thing rivets 828 -950
+thing harpoons 614 -1121
+thing thermos 801 -901
+thing thermos 702 -850
+thing barrel 805 -1071
+thing vest 1792 -896
+decal 1566 -576 -68 window 64 60 on=p12
+decal 2018 -1216 -68 window 64 60 on=p12
+thing lampray 1576 -1149 a=225
+thing drudge 2105 -1138 a=315
+thing drudge 1489 -1091 a=315
+thing charges 1690 -1175
+thing rivets 2090 -744
+thing sardines 1504 -748
+thing sardines 2110 -634
+thing vest 2077 -1005
+thing medkit 2628 -956
+thing vest 2748 -956
+thing harpoons 2628 -836
+thing charges 2748 -836
+thing blue 0 -1792
+decal -146 -2080 156 sshift 84 34 on=K20
+decal 146 -2080 156 sshift 84 34 on=K20
+thing drudge 98 -1760 a=45
+thing lampray -71 -1896 a=45
+thing drudge 123 -1690 a=45
+thing snapper 211 -1632 a=0 g=ambK20
+thing drudge -161 -1779 a=180 g=ambK20
+take blue spawn:ambK20;msg:BLUE_KEY._SOMETHING_NOTICED.
+thing cells -172 -1819
+thing harpoons 40 -1674
+thing cells 213 -1890
+thing thermos -118 -1545
+thing thermos 145 -1562
+decal 750 -1536 92 window 64 60 on=m21
+thing snapper 707 -1944 a=135
+thing drudge 845 -1726 a=180
+thing lampray 798 -1725 a=270
+thing cells 767 -1859
+thing harpoons 1060 -1656
+thing thermos 1014 -1851
+thing medkit 1093 -1906
+thing barrel 851 -1868
+thing vest 724 -1640
+thing drudge 1689 -1793 a=180
+thing drudge 1636 -1872 a=270
+thing lampray 1664 -1931 a=135
+thing cells 1896 -1780
+thing shells 1582 -1605
+thing sardines 1747 -1832
+thing thermos 1579 -1827
+thing cells 1792 -2728
+decal 1614 -2400 28 sshift 84 34 on=g32
+decal 1970 -2976 28 sshift 84 34 on=g32
+decal 2048 -2688 104 sexit 64 20 on=g32
+thing lampray 1984 -2806 a=0
+thing drudge 1998 -2889 a=135
+thing drudge 1624 -2834 a=45
+thing rivets 1599 -2799
+thing charges 1993 -2537
+thing thermos 1659 -2457
+thing sardines 1906 -2446
+decal 2850 -2912 12 smissing 40 52 on=E33
+thing drudge 2773 -2618 a=90
+thing snapper 2634 -2772 a=45
+thing drudge 2500 -2541 a=0
+thing shells 2844 -2847
+thing charges 2688 -2622
+thing sardines 2740 -2613
+thing thermos 2587 -2510
+thing barrel 2721 -2779
+checkpoint do11m21
+checkpoint dc22g32

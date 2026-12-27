@@ -1,0 +1,175 @@
+title Shift 7: PUMP STATION NINE
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    E...S-p
+#    u...|.|
+#    h-gbr.k
+#    |...|..
+#    K.x?m..
+sky skynight
+
+
+# --- E00: way out
+poly E00 -128,-224 128,-224 224,-128 224,128 128,224 -128,224 -224,128 -224,-128 f=16 c=436 ft=sewerfloor ct=sky wt=brickdark lt=sewerfloor light=0.73 tint=0.88,1.12,0.88
+rect s0 -40 -40 40 40 in=E00 f=28 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E00 -136 -136 -104 -104 sewer
+pillar E00 -136 104 -104 136 sewer
+pillar E00 104 -136 136 -104 sewer
+pillar E00 104 104 136 136 sewer
+
+# --- S02: start
+poly S02 1632,-288 1952,-288 2048,-192 2048,192 1952,288 1632,288 1536,192 1536,-192 f=0 c=420 ft=sewerfloor ct=sky wt=brickdark lt=sewerfloor light=0.63 tint=0.88,1.12,0.88
+
+# --- p03: pool
+poly p03 2432,-256 2944,-256 3008,-192 3008,192 2944,256 2432,256 2368,192 2368,-192 f=-48 c=176 ft=concrete ct=concrete wt=sewer lt=sewer light=0.65 tint=0.88,1.12,0.88
+rect s1 2484 -144 2892 144 in=p03 f=-68 ft=slime lt=sewer wade pulse light=0.74
+rect s2 2640 -40 2736 40 in=s1 f=-44 ft=sewerfloor lt=sewer
+
+# --- h10: pillared hall
+rect h10 -288 -1152 288 -640 f=64 c=256 ft=concrete ct=concrete wt=brickdark lt=brickdark light=0.60 tint=0.88,1.12,0.88
+pillar h10 -186 -1066 -122 -1002 sewer
+pillar h10 -186 -790 -122 -726 sewer
+pillar h10 122 -1066 186 -1002 sewer
+pillar h10 122 -790 186 -726 sewer
+
+# --- g11: sunken pit
+rect g11 544 -1216 1248 -576 f=32 c=224 ft=concrete ct=concrete wt=sewer lt=sewer light=0.61 tint=0.88,1.12,0.88
+rect s3 800 -1112 992 -680 in=g11 f=-24 ft=concrete lt=sewer light=0.50
+rect s4 736 -944 800 -848 in=g11 fs=736,-896,32,800,-896,-24 ft=sewerfloor lt=sewer
+rect s5 992 -944 1056 -848 in=g11 fs=1056,-896,32,992,-896,-24 ft=sewerfloor lt=sewer
+
+# --- r12: raised dais
+rect r12 1536 -1216 2048 -576 f=16 c=272 ft=concrete ct=concrete wt=sewer lt=sewer light=0.54 tint=0.88,1.12,0.88
+rect s6 1688 -968 1896 -824 in=r12 f=80 ft=sewerfloor lt=sewer
+rect s7 1624 -936 1688 -856 in=r12 fs=1624,-896,16,1688,-896,80 ft=sewerfloor lt=sewer
+rect s8 1896 -936 1960 -856 in=r12 fs=1960,-896,16,1896,-896,80 ft=sewerfloor lt=sewer
+rect s9 1964 -1196 2028 -1132 in=r12 f=80 ft=tread lt=machine
+rect s10 1900 -1196 1964 -1132 in=r12 f=48 ft=tread lt=machine
+
+# --- k13: brass key
+rect k13 2400 -1184 2976 -608 f=-112 c=176 ft=concrete ct=concrete wt=sewer lt=sewer light=0.68 tint=0.88,1.12,0.88
+rect s11 2648 -936 2728 -856 in=k13 f=-88 ft=sewerfloor lt=sewer light=0.95 pulse
+rect s12 2892 -692 2956 -628 in=k13 f=-48 ft=tread lt=machine
+rect s13 2828 -692 2892 -628 in=k13 f=-80 ft=tread lt=machine
+
+# --- K20: blue key
+poly K20 -192,-2080 192,-2080 256,-2016 256,-1568 192,-1504 -192,-1504 -256,-1568 -256,-2016 f=32 c=288 ft=concrete ct=concrete wt=sewer lt=sewer light=0.60 tint=0.88,1.12,0.88
+rect s14 -40 -1832 40 -1752 in=K20 f=56 ft=sewerfloor lt=sewer light=0.95 pulse
+
+# --- x21: secret
+rect x21 768 -1920 1024 -1664 f=-48 c=176 ft=concrete ct=concrete wt=sewer lt=sewer light=0.61 tint=0.88,1.12,0.88 secret
+
+# --- m22: machinery
+poly m22 1568,-2048 2016,-2048 2112,-1952 2112,-1632 2016,-1536 1568,-1536 1472,-1632 1472,-1952 f=-48 c=176 ft=concrete ct=concrete wt=sewer lt=sewer light=0.70 tint=0.88,1.12,0.88
+rect s15 1582 -1972 2002 -1916 in=m22 f=-24 ft=belt lt=machine scroll=-70,0
+rect s16 1582 -1668 2002 -1612 in=m22 f=-24 ft=belt lt=machine scroll=70,0
+rect s17 1748 -1836 1836 -1748 in=m22 f=-40 crush=-34,102 ft=hazard lt=hazard
+stairs cS02p03 2048 -64 2368 64 e 3 0 -48 cs=2048,0,136,2368,0,88 ft=sewerfloor ct=concrete wt=sewer light=0.53 tint=0.88,1.12,0.88
+rect dE00h10 -64 -240 64 -224 f=16 door=dblue open=128 stay key=blue ft=sewerfloor wt=dsteel light=0.47 tint=0.88,1.12,0.88
+stairs cE00h10 -64 -640 64 -240 s 3 16 64 cs=0,-240,152,0,-640,200 ft=sewerfloor ct=concrete wt=sewer light=0.47 tint=0.88,1.12,0.88
+stairs cS02r12 1728 -576 1856 -288 s 1 0 16 cs=1792,-288,136,1792,-576,152 ft=sewerfloor ct=concrete wt=sewer light=0.52 tint=0.88,1.12,0.88
+stairs cp03k13 2624 -608 2752 -256 s 4 -48 -112 cs=2688,-256,88,2688,-608,24 ft=sewerfloor ct=concrete wt=sewer light=0.55 tint=0.88,1.12,0.88
+stairs ch10g11 288 -960 544 -832 e 2 64 32 cs=288,-896,200,544,-896,168 ft=sewerfloor ct=concrete wt=sewer light=0.50 tint=0.88,1.12,0.88
+rect dg11r12 1248 -960 1264 -832 f=32 door=dbrass open=144 stay key=brass ft=sewerfloor wt=dsteel light=0.55 tint=0.88,1.12,0.88
+stairs cg11r12 1264 -960 1536 -832 e 1 32 16 cs=1264,-896,168,1536,-896,152 ft=sewerfloor ct=concrete wt=sewer light=0.55 tint=0.88,1.12,0.88
+stairs ch10K20 -64 -1504 64 -1152 s 2 64 32 cs=0,-1152,200,0,-1504,168 ft=sewerfloor ct=concrete wt=sewer light=0.56 tint=0.88,1.12,0.88
+stairs cr12m22 1728 -1536 1856 -1216 s 4 16 -48 cs=1792,-1216,152,1792,-1536,88 ft=sewerfloor ct=concrete wt=sewer light=0.49 tint=0.88,1.12,0.88
+rect dx21m22 1456 -1824 1472 -1760 f=-48 door=sewer open=64 quiet ft=sewerfloor wt=sewer light=0.53 tint=0.88,1.12,0.88
+rect cx21m22 1024 -1824 1456 -1760 f=-48 c=88 ft=sewerfloor ct=concrete wt=sewer light=0.53 flicker tint=0.88,1.12,0.88
+
+thing drudge -94 -32 a=90
+thing lampray 3 70 a=90
+thing rivets -51 -59
+thing shells 132 -186
+thing sardines -37 103
+thing sardines 49 72
+thing barrel 182 -124
+start 1792 0 0
+thing charges 1608 193
+thing cells 1751 151
+thing vest 2688 0
+decal 2510 256 16 pipe 28 128 on=p03
+decal 2866 -256 28 sdanger 84 34 on=p03
+thing urchin 2402 102 a=270
+thing urchin 2579 209 a=315
+thing urchin 2808 211 a=135
+thing snapper 2528 -206 a=180
+thing cells 2906 -194
+thing shells 2942 -187
+thing thermos 2541 190
+thing sardines 2948 -107
+thing barrel 2404 -183
+decal 194 -640 140 stide 84 34 on=h10
+decal 0 -640 216 sexit 64 20 on=h10
+thing snapper 246 -1086 a=315
+thing drudge 102 -868 a=225
+thing drudge -24 -981 a=0
+thing snapper -76 -1033 a=45
+thing shells -168 -817
+thing shells 144 -872
+thing medkit 159 -1113
+thing medkit 173 -704
+thing vest -39 -778
+thing shells 896 -936
+thing drudge 685 -997 a=225
+thing drudge 1110 -1128 a=135
+thing drudge 622 -1036 a=270
+thing shells 1132 -739
+thing harpoons 656 -1123
+thing sardines 1047 -1177
+thing sardines 1054 -994
+mask r12 s6 rail
+thing charges 1792 -896
+thing rivets 1996 -1164
+decal 1614 -1216 92 stide 84 34 on=r12
+thing urchin 1682 -1023 a=135
+thing drudge 1935 -772 a=225
+thing snapper 1664 -961 a=270
+thing snapper 1720 -1076 a=270
+thing shells 1789 -727
+thing harpoons 1665 -773
+thing sardines 1780 -1020
+thing sardines 1733 -1006
+thing barrel 1911 -642
+thing brass 2688 -896
+thing charges 2924 -660
+decal 2494 -608 -48 pipe 28 128 on=k13
+decal 2882 -608 -36 stide 84 34 on=k13
+thing urchin 2577 -885 a=180
+thing snapper 2500 -704 a=315
+thing urchin 2591 -1037 a=315
+thing urchin 2744 -1030 a=90
+thing snapper 2769 -816 a=0 g=ambk13
+thing lampray 2536 -655 a=225 g=ambk13
+take brass spawn:ambk13;msg:BRASS_KEY._AND_COMPANY.
+thing rivets 2873 -1136
+thing rivets 2916 -788
+thing shells 2802 -710
+thing medkit 2448 -733
+thing sardines 2675 -1068
+thing blue 0 -1792
+thing lampray 167 -1971 a=270
+thing lampray -115 -2037 a=135
+thing drudge -190 -1593 a=270 g=ambK20
+thing urchin 160 -1894 a=0 g=ambK20
+take blue spawn:ambK20;msg:BLUE_KEY._SOMETHING_NOTICED.
+thing shells -148 -1769
+thing cells -121 -1688
+thing shells 53 -1957
+thing sardines -11 -1725
+thing sardines -221 -1939
+thing barrel 63 -1868
+thing harpoons 836 -1852
+thing charges 956 -1852
+thing cells 836 -1732
+thing medkit 956 -1732
+thing snapper 1719 -1710 a=270
+thing drudge 1648 -1742 a=135
+thing urchin 1769 -1710 a=135
+thing drudge 2032 -1931 a=180
+thing shells 1678 -1779
+thing cells 2021 -2012
+thing sardines 1543 -1975
+thing sardines 1954 -1714
+thing barrel 1617 -1804
+checkpoint dE00h10
+checkpoint dg11r12

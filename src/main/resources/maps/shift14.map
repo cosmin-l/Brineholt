@@ -1,0 +1,251 @@
+title Shift 14: KEEPER'S COTTAGE
+# Built by Gen from its floor plan; edit freely, but rerunning Gen overwrites it.
+#    S=b-b=k
+#    ..|.|..
+#    x?o.h..
+#    ....b..
+#    K=r-b..
+#    u......
+#    g-E....
+sky skystorm
+
+
+# --- S00: start
+rect S00 -288 -256 288 256 f=0 c=420 ft=slabs ct=sky wt=brickdark lt=slabs light=0.64 tint=1.1,0.98,0.84
+rect s0 204 172 268 236 in=S00 f=64 ft=desk lt=desk
+rect s1 140 172 204 236 in=S00 f=32 ft=desk lt=desk
+
+# --- b01: lounge
+rect b01 544 -224 1248 224 f=-80 c=176 ft=carpet ct=beams wt=officewall lt=officewall light=0.59 tint=1.1,0.98,0.84
+rect s2 644 94 796 124 in=b01 f=-40 ft=counter lt=counter
+rect s3 1000 -124 1064 -74 in=b01 f=-52 ft=felt lt=counter
+rect s4 728 -124 792 -74 in=b01 f=-52 ft=counter lt=counter
+
+# --- b02: lounge
+rect b02 1504 -224 2080 224 f=-160 c=96 ft=floorwood ct=plaster wt=barwall lt=barwall light=0.66 tint=1.1,0.98,0.84
+rect s5 1604 94 1692 124 in=b02 f=-120 ft=counter lt=counter
+rect s6 1896 -124 1960 -74 in=b02 f=-132 ft=felt lt=counter
+rect s7 1624 -124 1688 -74 in=b02 f=-132 ft=counter lt=counter
+
+# --- k03: brass key
+rect k03 2368 -256 3008 256 f=-128 c=160 ft=checker ct=beams wt=officewall lt=officewall light=0.67 tint=1.1,0.98,0.84
+rect s8 2648 -40 2728 40 in=k03 f=-104 ft=floorwood lt=counter light=0.95 pulse
+rect s9 2388 -236 2452 -172 in=k03 f=-64 ft=desk lt=desk
+rect s10 2452 -236 2516 -172 in=k03 f=-96 ft=desk lt=desk
+
+# --- x10: secret
+rect x10 -128 -1024 128 -768 f=-96 c=160 ft=checker ct=beams wt=officewall lt=officewall light=0.62 tint=1.1,0.98,0.84 secret
+
+# --- o11: outdoors
+poly o11 640,-1216 1152,-1216 1248,-1120 1248,-672 1152,-576 640,-576 544,-672 544,-1120 f=-96 c=324 ft=slabs ct=sky wt=brickdark lt=slabs light=0.73 tint=1.1,0.98,0.84
+rect s11 1068 -1100 1132 -1036 in=o11 f=-32 ft=desk lt=desk
+rect s12 1004 -1100 1068 -1036 in=o11 f=-64 ft=desk lt=desk
+rect s13 660 -756 724 -692 in=o11 f=-32 ft=desk lt=desk
+rect s14 724 -756 788 -692 in=o11 f=-64 ft=desk lt=desk
+
+# --- h12: pillared hall
+poly h12 1504,-1184 2080,-1184 2144,-1120 2144,-672 2080,-608 1504,-608 1440,-672 1440,-1120 f=-208 c=80 ft=checker ct=beams wt=officewall lt=officewall light=0.68 tint=1.1,0.98,0.84
+pillar h12 1582 -1074 1630 -1026 counter
+pillar h12 1582 -766 1630 -718 counter
+pillar h12 1954 -1074 2002 -1026 counter
+pillar h12 1954 -766 2002 -718 counter
+rect s15 1736 -952 1848 -840 in=h12 f=-200 ft=floorwood lt=counter light=0.78
+
+# --- K20: blue key
+poly K20 -288,-2048 288,-2048 352,-1984 352,-1600 288,-1536 -288,-1536 -352,-1600 -352,-1984 f=-240 c=16 ft=checker ct=plaster wt=cabin lt=cabin light=0.61 tint=1.1,0.98,0.84
+rect s16 -40 -1832 40 -1752 in=K20 f=-216 ft=floorwood lt=counter light=0.95 pulse
+rect s17 -268 -1964 -204 -1900 in=K20 f=-176 ft=desk lt=desk
+rect s18 -204 -1964 -140 -1900 in=K20 f=-208 ft=desk lt=desk
+
+# --- r21: raised dais
+poly r21 736,-2112 1056,-2112 1152,-2016 1152,-1568 1056,-1472 736,-1472 640,-1568 640,-2016 f=-208 c=16 ft=checker ct=beams wt=barwall lt=barwall light=0.58 tint=1.1,0.98,0.84
+rect s19 792 -1864 1000 -1720 in=r21 f=-144 ft=floorwood lt=counter
+rect s20 728 -1832 792 -1752 in=r21 fs=728,-1792,-208,792,-1792,-144 ft=carpet lt=counter
+rect s21 1000 -1832 1064 -1752 in=r21 fs=1064,-1792,-208,1000,-1792,-144 ft=carpet lt=counter
+
+# --- b22: lounge
+poly b22 1504,-2080 2080,-2080 2144,-2016 2144,-1568 2080,-1504 1504,-1504 1440,-1568 1440,-2016 f=-224 c=64 ft=checker ct=beams wt=cabin lt=cabin light=0.68 tint=1.1,0.98,0.84
+rect s22 1540 -1634 1692 -1604 in=b22 f=-184 ft=counter lt=counter
+rect s23 1896 -1980 1960 -1930 in=b22 f=-196 ft=felt lt=counter
+rect s24 1624 -1980 1688 -1930 in=b22 f=-196 ft=counter lt=counter
+
+# --- g30: sunken pit
+rect g30 -288 -2944 288 -2432 f=-240 c=-16 ft=checker ct=plaster wt=cabin lt=cabin light=0.60 tint=1.1,0.98,0.84
+rect s25 -96 -2840 96 -2536 in=g30 f=-296 ft=checker lt=counter light=0.48
+rect s26 -160 -2736 -96 -2640 in=g30 fs=-160,-2688,-240,-96,-2688,-296 ft=carpet lt=counter
+rect s27 96 -2736 160 -2640 in=g30 fs=160,-2688,-240,96,-2688,-296 ft=carpet lt=counter
+
+# --- E31: way out
+rect E31 672 -2912 1120 -2464 f=-288 c=132 ft=slabs ct=sky wt=brickdark lt=slabs light=0.69 tint=1.1,0.98,0.84
+rect s28 856 -2728 936 -2648 in=E31 f=-276 ft=hazard lt=hazard exit light=0.95 pulse
+pillar E31 760 -2824 792 -2792 counter
+pillar E31 760 -2584 792 -2552 counter
+pillar E31 1000 -2824 1032 -2792 counter
+pillar E31 1000 -2584 1032 -2552 counter
+rect dS00b01 288 -64 304 64 f=0 door=dwood open=112  ft=carpet wt=dwood light=0.45 tint=1.1,0.98,0.84
+stairs cS00b01 304 -64 544 64 e 5 0 -80 cs=304,0,136,544,0,56 ft=carpet ct=plaster wt=barwall light=0.45 tint=1.1,0.98,0.84
+stairs cb01b02 1248 -64 1504 64 e 5 -80 -160 cs=1248,0,56,1504,0,-24 ft=carpet ct=plaster wt=barwall light=0.48 tint=1.1,0.98,0.84
+rect db02k03 2080 -64 2096 64 f=-160 door=dwood open=-48  ft=carpet wt=dwood light=0.53 tint=1.1,0.98,0.84
+stairs cb02k03 2096 -64 2368 64 e 2 -160 -128 cs=2096,0,-24,2368,0,8 ft=carpet ct=plaster wt=barwall light=0.53 tint=1.1,0.98,0.84
+stairs cb01o11 832 -576 960 -224 s 1 -80 -96 cs=896,-224,56,896,-576,40 ft=carpet ct=plaster wt=barwall light=0.50 tint=1.1,0.98,0.84
+stairs cb02h12 1728 -608 1856 -224 s 3 -160 -208 cs=1792,-224,-24,1792,-608,-72 ft=carpet ct=plaster wt=barwall light=0.44 tint=1.1,0.98,0.84
+rect dx10o11 528 -928 544 -864 f=-96 door=brickdark open=16 quiet ft=carpet wt=brickdark light=0.44 tint=1.1,0.98,0.84
+rect cx10o11 128 -928 528 -864 f=-96 c=40 ft=carpet ct=plaster wt=brickdark light=0.44 tint=1.1,0.98,0.84
+rect dh12b22 1728 -1200 1856 -1184 f=-208 door=dbrass open=-96 stay key=brass ft=carpet wt=dwood light=0.50 tint=1.1,0.98,0.84
+stairs ch12b22 1728 -1504 1856 -1200 s 1 -208 -224 cs=1792,-1200,-72,1792,-1504,-88 ft=carpet ct=plaster wt=barwall light=0.50 tint=1.1,0.98,0.84
+rect dK20r21 352 -1856 368 -1728 f=-240 door=dwood open=-128  ft=carpet wt=dwood light=0.44 tint=1.1,0.98,0.84
+stairs cK20r21 368 -1856 640 -1728 e 2 -240 -208 cs=368,-1792,-104,640,-1792,-72 ft=carpet ct=plaster wt=barwall light=0.44 tint=1.1,0.98,0.84
+stairs cr21b22 1152 -1856 1440 -1728 e 1 -208 -224 cs=1152,-1792,-72,1440,-1792,-88 ft=carpet ct=plaster wt=barwall light=0.51 tint=1.1,0.98,0.84
+rect dK20g30 -64 -2064 64 -2048 f=-240 door=dblue open=-128 stay key=blue ft=carpet wt=dwood light=0.51 tint=1.1,0.98,0.84
+rect cK20g30 -64 -2432 64 -2064 f=-240 c=-104 ft=carpet ct=plaster wt=barwall light=0.51 tint=1.1,0.98,0.84
+stairs cg30E31 288 -2752 672 -2624 e 3 -240 -288 cs=288,-2688,-104,672,-2688,-152 ft=carpet ct=plaster wt=barwall light=0.47 tint=1.1,0.98,0.84
+
+start 0 0 0
+thing sardines 236 204
+thing shells -190 145
+thing harpoons -130 186
+thing stool 660 78
+thing stool 704 78
+thing stool 748 78
+thing stool 792 78
+thing bottle 674 109 z=-40
+thing brew 1112 196
+decal 670 224 -4 window 64 60 on=b01
+decal 1122 224 -4 window 64 60 on=b01
+thing snapper 1115 -41 a=0
+thing urchin 1209 -154 a=0
+thing drudge 973 -57 a=45
+thing drudge 824 -81 a=0
+thing cells 1162 110
+thing cells 1076 -175
+thing medkit 1205 -189
+thing thermos 1013 -159
+thing stool 1620 78
+thing stool 1664 78
+thing bottle 1634 109 z=-120
+thing brew 1976 196
+decal 1986 224 -84 mirror 64 60 on=b02
+thing snapper 1719 -32 a=180
+thing lampray 1843 -11 a=225
+thing lampray 1639 -161 a=225
+thing harpoons 1876 -102
+thing harpoons 1891 -188
+thing medkit 1585 103
+thing thermos 1786 -10
+thing barrel 1659 10
+thing brass 2688 0
+thing shells 2420 -204
+decal 2478 256 -52 mirror 64 60 on=k03
+decal 2898 -256 -52 mirror 64 60 on=k03
+thing lampray 2416 -105 a=315
+thing lampray 2917 -200 a=315
+thing urchin 2904 156 a=45 g=ambk03
+thing drudge 2936 -121 a=45 g=ambk03
+take brass spawn:ambk03;msg:BRASS_KEY._AND_COMPANY.
+thing shells 2684 -91
+thing charges 2860 79
+thing rivets 2620 -51
+thing medkit 2858 -139
+thing medkit 2819 104
+thing vest 2830 151
+thing cells -60 -956
+thing medkit 60 -956
+thing vest -60 -836
+thing harpoons 60 -836
+thing shells 1100 -1068
+thing shells 692 -724
+thing lamp 766 -616
+thing lamp 1026 -616
+thing drudge 743 -797 a=180
+thing snapper 811 -1053 a=90
+thing drudge 652 -998 a=180
+thing snapper 1171 -1023 a=180
+thing harpoons 724 -1001
+thing charges 945 -895
+thing sardines 882 -966
+thing medkit 852 -1046
+thing barrel 676 -647
+decal 1598 -1184 -132 window 64 60 on=h12
+decal 1986 -608 -132 window 64 60 on=h12
+thing drudge 1700 -732 a=135
+thing lampray 1619 -654 a=315
+thing drudge 1813 -759 a=0
+thing urchin 1893 -1039 a=90 g=enterh12
+thing lampray 1533 -1097 a=270 g=enterh12
+enter h12 spawn:enterh12
+thing shells 1916 -880
+thing shells 2057 -776
+thing charges 1509 -793
+thing sardines 1492 -1042
+thing sardines 1695 -997
+thing vest 1663 -791
+thing blue 0 -1792
+thing charges -236 -1932
+decal -194 -2048 -164 mirror 64 60 on=K20
+decal 194 -2048 -164 smissing 40 52 on=K20
+thing urchin -187 -1644 a=225
+thing snapper 89 -1752 a=315
+thing lampray 216 -1649 a=225
+thing snapper 86 -1691 a=90
+thing urchin 137 -1686 a=270 g=ambK20
+thing lampray -184 -1766 a=225 g=ambK20
+take blue spawn:ambK20;msg:BLUE_KEY._SOMETHING_NOTICED.
+thing cells -68 -1797
+thing cells 228 -1690
+thing shells 19 -1868
+thing shells 103 -1575
+thing medkit 147 -1971
+thing thermos -245 -1654
+thing barrel -225 -1829
+thing cells 896 -1792
+thing lampray 680 -1581 a=90
+thing snapper 689 -1984 a=225
+thing snapper 1045 -1640 a=90
+thing urchin 726 -1627 a=135
+thing cells 768 -1726
+thing rivets 1088 -2014
+thing thermos 873 -1971
+thing medkit 748 -1589
+thing stool 1556 -1650
+thing stool 1600 -1650
+thing stool 1644 -1650
+thing stool 1688 -1650
+thing bottle 1570 -1619 z=-184
+thing brew 2008 -1596
+decal 1598 -2080 -148 window 64 60 on=b22
+decal 1986 -1504 -148 window 64 60 on=b22
+thing urchin 1892 -1871 a=225
+thing lampray 2082 -1611 a=45
+thing drudge 1915 -1551 a=90
+thing cells 1815 -1925
+thing shells 1543 -1900
+thing thermos 1750 -1847
+thing sardines 2069 -2019
+thing shells 0 -2728
+decal -194 -2432 -164 mirror 64 60 on=g30
+decal 194 -2432 -164 window 64 60 on=g30
+decal 288 -2688 -88 sexit 64 20 on=g30
+thing urchin -108 -2907 a=225
+thing urchin 206 -2584 a=225
+thing drudge -246 -2565 a=45
+thing drudge 132 -2822 a=225
+thing snapper -164 -2562 a=180
+thing drudge 191 -2861 a=180 g=enterg30
+thing drudge -218 -2873 a=225 g=enterg30
+enter g30 spawn:enterg30
+thing harpoons -171 -2869
+thing shells 158 -2865
+thing shells 161 -2764
+thing shells 127 -2593
+thing thermos -123 -2844
+thing thermos -160 -2767
+thing vest 166 -2610
+thing snapper 828 -2778 a=45
+thing urchin 789 -2707 a=180
+thing lampray 965 -2660 a=90
+thing rivets 968 -2793
+thing cells 816 -2598
+thing thermos 722 -2503
+thing thermos 796 -2844
+checkpoint dh12b22
+checkpoint dK20g30
